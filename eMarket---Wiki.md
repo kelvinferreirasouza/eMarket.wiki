@@ -1,5 +1,6 @@
 ## Título
-**eMarket - E-Commerce para Supermercados** . 
+**eMarket - E-Commerce para Supermercados**  
+
 **- Kelvin Ferreira Souza - kelvin@ferreirasouza.com**
 
 ***
