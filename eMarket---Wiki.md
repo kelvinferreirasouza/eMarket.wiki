@@ -14,7 +14,7 @@
 
 ## 1. Introdução  
 
- Atualmente as vendas online estão crescendo exponencialmente após a popularização da internet e cada vez mais usuários procuram por soluções que agilizem as suas tarefas diárias, levando isto em consideração, o objetivo deste sistema é suprir a necessidade de estabelecimentos comerciais que necessitam de uma ferramenta para facilitar o processo de vendas aos seus clientes por meio de uma plataforma online totalmente gerenciável, permitindo que o cliente possam realizar seus pedidos no site e receber suas compras em sua residência ao invés de ter que se deslocar até o local do estabelecimento. 
+ Atualmente as vendas online estão crescendo exponencialmente após a popularização da internet, cada vez mais usuários procuram por soluções que agilizem as suas tarefas diárias, levando isto em consideração, o objetivo deste sistema é suprir a necessidade de estabelecimentos comerciais que necessitam de um _e-commerce_ totalmente gerenciável, possibilitando que o cliente possam realizar seus pedidos no site e receber suas compras em sua residência ao invés de ter que se deslocar até o local do estabelecimento. 
 
 ## 2. Motivação / Justificativa  
 
