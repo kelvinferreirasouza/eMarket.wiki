@@ -22,6 +22,9 @@ Ciente de que os canais de tele-vendas muitas vezes não conseguem suprir a dema
 
 ## 3. Objetivos  
 ### 3.1 Objetivos Gerais
+
+Este projeto tem como objetivo geral desenvolver uma aplicação totalmente _web_ que facilite o processo de vendas de Supermercados
+
 ### 3.2 Objetivos Específicos
 Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
