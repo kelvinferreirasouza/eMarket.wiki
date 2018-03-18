@@ -14,7 +14,7 @@
 
 ## 1. Introdução  
 
-Atualmente as vendas online estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida da população brasileira. Para acompanhar este crescimento, a industria de varejo, necessita de plataformas online cada vez mais completas para dar maior conforto ao seus clientes.     
+Atualmente as vendas online estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida da população brasileira. Para acompanhar este crescimento, a industria de varejo, necessita de plataformas online cada vez mais completas e organizadas para oferecer maior conforto ao seus clientes.     
 
 Cada vez mais usuários procuram por soluções que agilizem as suas tarefas diárias, levando isto em consideração, o objetivo deste projeto é suprir a necessidade de estabelecimentos comerciais que necessitam de um _e-commerce_ totalmente gerenciável, possibilitando que os clientes possam realizar seus pedidos no site e receber suas compras em sua residência ao invés de ter que se deslocar até o local do estabelecimento. 
 
