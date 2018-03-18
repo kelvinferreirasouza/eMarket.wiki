@@ -48,13 +48,12 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 
 ***
 
-## 4. Projeto do Sistema
+## 4. Levantamento de Requisitos
 
-### 4.1 Levantamento de Requisitos
-xxxx
+### 4.1 Requisitos Funcionais
 
-### 4.2 Requisitos Funcionais
 A seguir serão apresentados os requisitos funcionais:
+
 * **[RF 001] Cadastrar Empresa**  
 * **[RF 002] Cadastrar Usuários**    
 * **[RF 003] Cadastrar Marcas**  
@@ -81,7 +80,8 @@ A seguir serão apresentados os requisitos funcionais:
 * **[RF 024] Gerar Relatório de Clientes que mais compram**  
 * **[RF 025] Gerar Gráfico de Vendas**  
 
-### 4.3 Requisitos Não Funcionais
+### 4.2 Requisitos Não Funcionais
+
 A seguir serão apresentados os requisitos não funcionais:
 
 * **[RNF 001] O Sistema deve ser _web_**  
@@ -89,10 +89,14 @@ A seguir serão apresentados os requisitos não funcionais:
 * **[RNF 003] O Sistema deve rodar nas versões mais recentes dos principais navegadores**  
 * **[RNF 004] O Sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**  
 
-### 4.4 Diagrama ER
+***
+
+## 5. Diagrama ER
 xxxx
 
-### 4.5 Tecnologias Utilizadas
+***
+
+## 6. Tecnologias Utilizadas
 
 * PHP
 * HTML
@@ -104,11 +108,14 @@ xxxx
 * MYSQL
 * Laravel
 
+***
 
-### 4.6 Cronograma  
+## 7 Cronograma  
 xxxx
 
-### 4.7 Barra de Progresso
+***
+
+## 8. Barra de Progresso
 ![](http://oi64.tinypic.com/142lh5.jpg)
 
 ***
