@@ -16,7 +16,7 @@
 
 Atualmente as vendas online estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida da população brasileira. Para acompanhar este crescimento, a industria de varejo, necessita de plataformas online cada vez mais completas e organizadas para oferecer maior conforto ao seus clientes.     
 
-Cada vez mais usuários procuram por soluções que agilizem as suas tarefas do dia-a-dia, levando isto em consideração, o objetivo deste projeto é suprir a necessidade de estabelecimentos comerciais que necessitam de um _e-commerce_ totalmente gerenciável, possibilitando que os clientes possam realizar seus pedidos no site e receber suas compras em sua residência ao invés de ter que se deslocar até o local do estabelecimento. 
+Cada vez mais usuários procuram por soluções que agilizem as tarefas do seu dia-a-dia, levando isto em consideração, o objetivo deste projeto é suprir a necessidade de estabelecimentos comerciais que necessitam de um _e-commerce_ totalmente gerenciável, possibilitando que os clientes possam realizar seus pedidos no site e receber suas compras em sua residência ao invés de ter que se deslocar até o local do estabelecimento. 
 
 ***
 
@@ -54,7 +54,31 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 xxxx
 
 ### 4.2 Requisitos Funcionais
-xxxx 
+* **[RF 000] Cadastrar Empresa**  
+* **[RF 000] Cadastrar Usuários**  
+* **[RF 000] Cadastrar Produtos**  
+* **[RF 000] Cadastrar Marcas**  
+* **[RF 000] Cadastrar Fornecedores**  
+* **[RF 000] Cadastrar Formas de Pagamento**  
+* **[RF 000] Cadastrar Formas de de Entrega**  
+* **[RF 000] Cadastrar Tipos de Usuário**  
+* **[RF 000] Cadastrar Frota de Entrega**      
+* **[RF 000] Listar Produtos**  
+* **[RF 000] Listar Usuários**  
+* **[RF 000] Listar Vendas**  
+* **[RF 000] Listar Frota de Veículos**  
+* **[RF 000] Permitir pesquisa por filtro de preço**  
+* **[RF 000] Permitir pesquisa por filtro de categoria**  
+* **[RF 000] Permitir pesquisa por filtro de marca**  
+* **[RF 000] Permitir pesquisa por filtro de produtos mais vendidos**  
+* **[RF 000] Permitir pesquisa por filtro de maior e menor preço**  
+* **[RF 000] Gerar Relatório de Vendas**  
+* **[RF 000] Gerar Relatório de Estoque**
+* **[RF 000] Gerar Relatório de Produtos com Estoque Minimo**
+* **[RF 000] Gerar Relatório dos Produtos Mais Vendidos**    
+* **[RF 000] Gerar Relatório de Clientes que mais compram**  
+* **[RF 000] Gerar Gráfico de Vendas**  
+
 ### 4.3 Requisitos Não Funcionais
 xxxx
 
@@ -62,7 +86,17 @@ xxxx
 xxxx
 
 ### 4.5 Tecnologias Utilizadas
-xxxx
+
+* PHP
+* HTML
+* CSS
+* Bootstrap
+* JavaScript
+* jQuery
+* Ajax
+* MYSQL
+* Laravel
+
 
 ### 4.6 Cronograma  
 xxxx
