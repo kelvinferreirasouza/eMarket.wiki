@@ -1,8 +1,8 @@
-### Objetivos Gerais
+## Objetivos Gerais
 
 Este projeto tem como objetivo geral desenvolver uma aplicação totalmente _web_ que facilite o processo de vendas de Supermercados
 
-### Objetivos Específicos
+## Objetivos Específicos
 Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
 * Aprofundar os conhecimentos na linguagem de programação PHP
