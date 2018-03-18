@@ -18,7 +18,7 @@
 
 ## 2. Motivação / Justificativa  
 
-Ciente de que os canais de tele-vendas muitas vezes não conseguem suprir a demanda e não oferecem um número satisfatório de informações, além de terem tendencias a sofrerem com problemas operacionais de comprometimento da equipe que afetam diretamente no atendimento ao cliente, pensou-se em desenvolver uma plataforma digital que visa facilitar o acesso a estas informações de forma organizada e centralizada, criando um ambiente mais agradável para que os usuários possam realizar suas compras.
+Ciente de que os canais de tele-vendas muitas vezes não conseguem suprir a demanda e não oferecem um número satisfatório de informações, além de terem tendencias a sofrerem com problemas operacionais de comprometimento da equipe que afetam diretamente no atendimento ao cliente, pensou-se em desenvolver uma plataforma digital que visa facilitar o acesso a estas informações de forma organizada e centralizada, criando um ambiente mais agradável para que os clientes possam realizar suas compras sem sairem de casa.
 
 ## 3. Objetivos  
 ### 3.1 Objetivos Gerais
