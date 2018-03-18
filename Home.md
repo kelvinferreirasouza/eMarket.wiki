@@ -115,7 +115,7 @@ xxxx
 
 ***
 
-## 8. Barra de Progresso
+## 8. Status do Projeto
 ![](http://oi64.tinypic.com/142lh5.jpg)
 
 ***
