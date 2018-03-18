@@ -109,7 +109,7 @@ xxxx
 xxxx
 
 ### 4.7 Barra de Progresso
-![](http://oi63.tinypic.com/2dv4k8w.jpg)
+![](http://oi64.tinypic.com/142lh5.jpg)
 
 ***
 
