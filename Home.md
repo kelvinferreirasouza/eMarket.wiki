@@ -109,7 +109,7 @@ xxxx
 xxxx
 
 ### 4.7 Barra de Progresso
-![](https://ibb.co/cUFVHx)
+![](http://oi63.tinypic.com/2dv4k8w.jpg)
 
 ***
 
