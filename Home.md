@@ -108,6 +108,9 @@ xxxx
 ### 4.6 Cronograma  
 xxxx
 
+### 4.7 Status do Projeto
+Aqui ficará um barra de status com a porcentagem do projeto pronta, atrasada e a fazer.
+
 ***
 
 ## 5. Referências
