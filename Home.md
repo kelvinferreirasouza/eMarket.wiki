@@ -14,15 +14,18 @@
 
 ## 1. Introdução  
 
-Atualmente as vendas online estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida da população brasileira. Para acompanhar este crescimento, a industria de varejo, necessita de plataformas online cada vez mais completas e organizadas para oferecer maior conforto ao seus clientes.     
+Atualmente as compras online estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida dos brasileiros. 
+Para acompanhar este crescimento, a indústria de varejo, necessita de sistemas online cada vez mais completos e organizados que ofereçam uma experiência com maior conforto e simplicidade aos seus clientes.     
 
-Cada vez mais usuários procuram por soluções que agilizem as tarefas do seu dia-a-dia, levando isto em consideração, o objetivo deste projeto é suprir a necessidade de estabelecimentos comerciais que necessitam de um _e-commerce_ totalmente gerenciável, possibilitando que os clientes possam realizar seus pedidos no site e receber suas compras em sua residência ao invés de ter que se deslocar até o local do estabelecimento. 
+A cada dia que passa, mais pessoas procuram por soluções tecnológicas que possam agilizar as tarefas do seu dia-a-dia, tanto o público jovem quanto o público com uma idade mais avançada, principalmente aqueles que possuem problemas de locomoção e que dependiam da ajuda de familiares para navegar na internet e realizar compras. 
+
+Levando estes fatos em consideração, o objetivo deste projeto é tornar a experiência de usuário (UX) o mais simplificada possível, para que, qualquer usuário leigo consiga utilizar o sistema e realizar suas compras sem qualquer problema. Além de atender a necessidade de estabelecimentos que precisam de um _e-commerce_ para divulgar e alavancar suas vendas, possibilitando aos seus clientes realizarem seus pedidos no site e receber suas compras em sua residência sem a necessidade de deslocamento. 
 
 ***
 
 ## 2. Motivação / Justificativa  
 
-Ciente de que os canais de tele-vendas muitas vezes não conseguem suprir a demanda e não oferecem um número satisfatório de informações, além de terem tendencias a sofrerem com problemas operacionais de comprometimento da equipe que afetam diretamente no atendimento ao cliente, pensou-se em desenvolver uma plataforma digital que visa facilitar o acesso a estas informações de forma organizada e centralizada, criando um ambiente mais agradável para que os clientes possam realizar suas compras sem sairem de casa.
+Ciente de que os canais de televendas e suporte ao cliente muitas vezes não conseguem suprir a demanda e não oferecem um número satisfatório de informações, além de terem tendência a sofrer problemas operacionais e comprometimento da equipe o que afeta diretamente a resposta ao cliente, pensou-se em desenvolver uma plataforma digital que visa facilitar o acesso a estas informações de forma organizada e centralizada, criando um ambiente mais agradável para que os clientes possam realizar suas compras sem saírem de casa.
 
 ***
 
@@ -75,7 +78,7 @@ A seguir serão apresentados os requisitos funcionais:
 * **[RF 019] Permitir pesquisa por filtro de maior e menor preço**  
 * **[RF 020] Gerar Relatório de Vendas**  
 * **[RF 021] Gerar Relatório de Estoque**
-* **[RF 022] Gerar Relatório de Produtos com Estoque Minimo**
+* **[RF 022] Gerar Relatório de Produtos com Estoque Mínimo**
 * **[RF 023] Gerar Relatório dos Produtos Mais Vendidos**    
 * **[RF 024] Gerar Relatório de Clientes que mais compram**  
 * **[RF 025] Gerar Gráfico de Vendas**  
@@ -121,3 +124,4 @@ xxxx
 ***
 
 ## 9. Referências
+xxxx
