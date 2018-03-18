@@ -1,3 +1,7 @@
+## Motivação
+
+Ciente de que os canais de tele-vendas muitas vezes não conseguem suprir a demanda e não oferecem um número satisfatório de informações, além de terem tendencias a sofrerem com problemas operacionais de comprometimento da equipe que afetam diretamente no atendimento ao cliente, pensou-se em desenvolver uma plataforma digital que visa facilitar o acesso a estas informações de forma organizada e centralizada, criando um ambiente mais agradável para que os clientes possam realizar suas compras sem sairem de casa.
+
 ## Objetivos Gerais
 
 Este projeto tem como objetivo geral desenvolver uma aplicação totalmente _web_ que facilite o processo de vendas de Supermercados
