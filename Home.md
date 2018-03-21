@@ -118,10 +118,5 @@ xxxx
 
 ***
 
-## 8. Status do Projeto
-![](http://oi64.tinypic.com/142lh5.jpg)
-
-***
-
 ## 9. Referências
 xxxx
