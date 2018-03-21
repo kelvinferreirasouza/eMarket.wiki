@@ -116,9 +116,16 @@ xxxx
 
 ***
 
-## 7 Cronograma  
+## 7. Cronograma  
 xxxx
 
 ***
 
+## 8. Gerenciamento do Projeto
+
+Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
+[Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
+
 ## 9. Referências
+
+xxxx
