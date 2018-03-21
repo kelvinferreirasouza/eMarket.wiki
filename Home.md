@@ -17,12 +17,12 @@
 
 ## 1. Introdução  
 
-Atualmente as compras online estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida dos brasileiros. 
+<p align="justify">Atualmente as compras online estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida dos brasileiros. 
 Para acompanhar este crescimento, a indústria de varejo, necessita de sistemas online cada vez mais completos e organizados que ofereçam uma experiência com maior conforto e simplicidade aos seus clientes.     
 
 A cada dia que passa, mais pessoas procuram por soluções tecnológicas que possam agilizar as tarefas do seu dia-a-dia, tanto o público jovem quanto o público com uma idade mais avançada, principalmente aqueles que possuem problemas de locomoção e que dependiam da ajuda de familiares para navegar na internet e realizar compras. 
 
-Levando estes fatos em consideração, o objetivo deste projeto é tornar a experiência de usuário (UX) o mais simplificada possível, para que, qualquer usuário leigo consiga utilizar o sistema e realizar suas compras sem qualquer problema. Além de atender a necessidade de estabelecimentos que precisam de um _e-commerce_ para divulgar e alavancar suas vendas, possibilitando aos seus clientes realizarem seus pedidos no site e receber suas compras em sua residência sem a necessidade de deslocamento. 
+Levando estes fatos em consideração, o objetivo deste projeto é tornar a experiência de usuário (UX) o mais simplificada possível, para que, qualquer usuário leigo consiga utilizar o sistema e realizar suas compras sem qualquer problema. Além de atender a necessidade de estabelecimentos que precisam de um _e-commerce_ para divulgar e alavancar suas vendas, possibilitando aos seus clientes realizarem seus pedidos no site e receber suas compras em sua residência sem a necessidade de deslocamento.</p>  
 
 ***
 
