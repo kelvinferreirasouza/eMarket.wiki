@@ -11,7 +11,7 @@
 ***
 
 ## Orientador
-* **Prof. Dr. Paulo Roberto Gomes Luzzardi**
+* ### **Prof. Dr. Paulo Roberto Gomes Luzzardi**
 
 ***
 
