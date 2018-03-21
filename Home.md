@@ -6,7 +6,7 @@
 
 ## **<p align="center"> **eMarket - E-Commerce para Supermercados**</p>**  
 
-### * **Kelvin Ferreira Souza - kelvin@ferreirasouza.com**
+* ###  **Kelvin Ferreira Souza - kelvin@ferreirasouza.com**
 
 ***
 
