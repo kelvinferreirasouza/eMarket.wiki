@@ -187,7 +187,7 @@ xxxx
                 <tr>
                       <td align="center">Aprofundar os conhecimentos em PHP</td>
                       <td>&nbsp;</td>
-                      <td>&nbsp;</td>
+                      <td align="center">X</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
@@ -200,7 +200,7 @@ xxxx
                 <tr>
                  <td align="center">Estudar Framework Laravel</td>
                       <td>&nbsp;</td>
-                      <td>&nbsp;</td>
+                      <td align="center">X</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
@@ -213,7 +213,7 @@ xxxx
                 <tr>
                  <td align="center">Estudar Framework Bootstrap</td>
                       <td>&nbsp;</td>
-                      <td>&nbsp;</td>
+                      <td align="center">X</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
