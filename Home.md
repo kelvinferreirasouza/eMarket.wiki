@@ -59,7 +59,8 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 * Desenvolver CRUD de Pedidos
 * Desenvolver integração com API do Correios
 * Desenvolver CRUD de Frota de Veículos
-* Desenvolver o sistema de geração de relatórios e gráficos
+* Desenvolver sistema de controle de permissões
+* Desenvolver sistema de geração de relatórios e gráficos
 * Escrever o Artigo
 
 ***
@@ -228,7 +229,7 @@ xxxx
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -385,9 +386,9 @@ xxxx
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
+                      <td align="center">X</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -397,8 +398,8 @@ xxxx
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -412,7 +413,7 @@ xxxx
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -432,6 +433,19 @@ xxxx
                       <td align="center">&nbsp;</td>
                 </tr>
                 <tr>
+                 <td align="center">Desenvolver sistema de controle de permissões</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
+                      <td align="center">X</td>
+                      <td align="center">X</td>
+                      <td align="center">X</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
                  <td align="center">Desenvolver o sistema de geração de relatórios</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -439,10 +453,10 @@ xxxx
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
                       <td align="center">X</td>
+                      <td align="center">X</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
                 </tr>
                 <tr>
                  <td align="center">Escrever o Artigo</td>
@@ -451,11 +465,11 @@ xxxx
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
+                      <td align="center">X</td>
+                      <td align="center">X</td>
+                      <td align="center">X</td>
+                      <td align="center">X</td>
                 </tr>
 	</tbody>
 </table>
