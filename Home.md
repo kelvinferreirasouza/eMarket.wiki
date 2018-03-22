@@ -48,9 +48,10 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 * Estudar as APIs de Pagamento
 * Estudar a API do Facebook
 * Estudar a API do Correios
+* Desenvolver Rotas e Migrations no Laravel
 * Desenvolver o _hotsite_
-* Desenvolver a área do cliente
 * Desenvolver a área administrativa
+* Desenvolver a área do cliente
 * Desenvolver CRUD de Setores
 * Desenvolver CRUD de Categorias 
 * Desenvolver CRUD de Produtos
@@ -210,7 +211,7 @@ xxxx
                       <td>&nbsp;</td>
                 </tr>
                 <tr>
-                 <td align="center">Estudar Framework BootStrap</td>
+                 <td align="center">Estudar Framework Bootstrap</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
