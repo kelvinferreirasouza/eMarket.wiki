@@ -422,7 +422,7 @@ xxxx
                  <td align="center">Desenvolver CRUD de Frota de Veículos</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -442,7 +442,7 @@ xxxx
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                 </tr>
                 <tr>
                  <td align="center">Escrever o Artigo</td>
