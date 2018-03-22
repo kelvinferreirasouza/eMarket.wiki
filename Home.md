@@ -17,8 +17,7 @@
 
 ## 1. Introdução  
 
-<p align="justify">Atualmente as compras online estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida dos brasileiros. 
-Para acompanhar este crescimento, a indústria de varejo, necessita de sistemas online cada vez mais completos e organizados que ofereçam uma experiência com maior conforto e simplicidade aos seus clientes.     
+<p align="justify">Atualmente as compras online estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida dos brasileiros. Para acompanhar este crescimento, a indústria de varejo, necessita de sistemas online cada vez mais completos e organizados que ofereçam uma experiência com maior conforto e simplicidade aos seus clientes.     
 
 A cada dia que passa, mais pessoas procuram por soluções tecnológicas que possam agilizar as tarefas do seu dia-a-dia, tanto o público jovem quanto o público com uma idade mais avançada, principalmente aqueles que possuem problemas de locomoção e que dependiam da ajuda de familiares para navegar na internet e realizar compras. 
 
@@ -61,7 +60,7 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 A seguir serão apresentados os requisitos funcionais:
 
 * **[RF 001] Cadastrar Empresa**  
-* **[RF 002] Cadastrar Usuários**    
+* **[RF 002] Cadastrar Funcionários**    
 * **[RF 003] Cadastrar Marcas**  
 * **[RF 004] Cadastrar Produtos**    
 * **[RF 005] Cadastrar Fornecedores**  
@@ -134,15 +133,316 @@ xxxx
 			<td><strong>Dezembro</strong></td>
 		</tr>
                 <tr>
-                      <td></td>
-                      <td></td>
-                      <td></td>
-                      <td></td>
-                      <td></td>
-                      <td></td>
-                      <td></td>
-                      <td></td>
-
+                      <td align="center">Verificar sistemas com mesmo objetivo</td>
+                      <td align="center">X</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                      <td align="center">Levantamento de Requisitos</td>
+                      <td align="center">X</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                      <td align="center">Desenvolver o Diagrama ER</td>
+                      <td>&nbsp;</td>
+                      <td align="center">X</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                      <td align="center">Aprofundar os conhecimentos em PHP</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Estudar Framework Laravel</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Estudar Framework BootStrap</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Estudar as APIs de Pagamento</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Estudar a API do Facebook</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Estudar a API do Correios</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver Rotas e Migrations no Laravel</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver o Hotsite</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver CRUD da Área Administrativa</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver CRUD da Área do Cliente</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                      <td>&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver área de Setores</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver área de Categorias</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver área de Produtos</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver área de Cargos</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver área de Formas de Pagamento</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver integração com API de Pagamento</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver área de Entrega</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver integração com API do Correios</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver área de Pedidos</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Desenvolver o sistema de geração de relatórios</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                </tr>
+                <tr>
+                 <td align="center">Escrever o Artigo</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
+                      <td align="center">&nbsp;</td>
                 </tr>
 	</tbody>
 </table>
