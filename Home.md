@@ -240,7 +240,7 @@ xxxx
                  <td align="center">Estudar a API do Facebook</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -253,7 +253,7 @@ xxxx
                  <td align="center">Estudar a API do Correios</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -279,8 +279,8 @@ xxxx
                  <td align="center">Desenvolver o Hotsite</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
