@@ -173,8 +173,8 @@ xxxx
                 </tr>
                 <tr>
                       <td align="center">Desenvolver o Diagrama ER</td>
-                      <td>&nbsp;</td>
                       <td align="center">X</td>
+                      <td>X</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
@@ -317,7 +317,7 @@ xxxx
                 <tr>
                  <td align="center">Desenvolver CRUD de Setores</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -330,7 +330,7 @@ xxxx
                 <tr>
                  <td align="center">Desenvolver CRUD de Categorias</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -343,7 +343,7 @@ xxxx
                 <tr>
                  <td align="center">Desenvolver CRUD de Produtos</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -357,7 +357,7 @@ xxxx
                  <td align="center">Desenvolver CRUD de Cargos</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -370,7 +370,7 @@ xxxx
                  <td align="center">Desenvolver CRUD de Formas de Pagamento</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
