@@ -101,10 +101,11 @@ A seguir serão apresentados os requisitos funcionais:
 
 A seguir serão apresentados os requisitos não funcionais:
 
-* **[RNF 001] O Sistema deve ser _web_**  
-* **[RNF 002] O Sistema deve ser responsivo**  
-* **[RNF 003] O Sistema deve rodar nas versões mais recentes dos principais navegadores**  
-* **[RNF 004] O Sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**  
+* **[RNF 001] O sistema deve ser _web_**  
+* **[RNF 002] O sistema deve ser responsivo**  
+* **[RNF 003] O sistema deve rodar nas versões mais recentes dos principais navegadores**  
+* **[RNF 004] O sistema deve ser distribuído
+* **[RNF 005] O sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**  
 
 ***
 
