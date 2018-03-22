@@ -121,16 +121,16 @@ xxxx
 	<tbody>
 		<tr>
 			<td><strong>FUNCIONALIDADE</strong></td>
-			<td><strong>Março</strong></td>
-			<td><strong>Abril</strong></td>
-			<td><strong>Maio</strong></td>
-			<td><strong>Junho</strong></td>
-			<td><strong>Julho</strong></td>
-			<td><strong>Agosto</strong></td>
-			<td><strong>Setembro</strong></td>
-			<td><strong>Outubro</strong></td>
-			<td><strong>Novembro</strong></td>
-			<td><strong>Dezembro</strong></td>
+			<td><strong>Mar</strong></td>
+			<td><strong>Abr</strong></td>
+			<td><strong>Mai</strong></td>
+			<td><strong>Jun</strong></td>
+			<td><strong>Jul</strong></td>
+			<td><strong>Ago</strong></td>
+			<td><strong>Set</strong></td>
+			<td><strong>Out</strong></td>
+			<td><strong>Nov</strong></td>
+			<td><strong>Dez</strong></td>
 		</tr>
                 <tr>
                       <td align="center">Verificar sistemas com mesmo objetivo</td>
