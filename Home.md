@@ -315,7 +315,7 @@ xxxx
                       <td>&nbsp;</td>
                 </tr>
                 <tr>
-                 <td align="center">Desenvolver área de Setores</td>
+                 <td align="center">Desenvolver CRUD de Setores</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -328,7 +328,7 @@ xxxx
                       <td align="center">&nbsp;</td>
                 </tr>
                 <tr>
-                 <td align="center">Desenvolver área de Categorias</td>
+                 <td align="center">Desenvolver CRUD de Categorias</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -341,7 +341,7 @@ xxxx
                       <td align="center">&nbsp;</td>
                 </tr>
                 <tr>
-                 <td align="center">Desenvolver área de Produtos</td>
+                 <td align="center">Desenvolver CRUD de Produtos</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -354,7 +354,7 @@ xxxx
                       <td align="center">&nbsp;</td>
                 </tr>
                 <tr>
-                 <td align="center">Desenvolver área de Cargos</td>
+                 <td align="center">Desenvolver CRUD de Cargos</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -367,7 +367,7 @@ xxxx
                       <td align="center">&nbsp;</td>
                 </tr>
                 <tr>
-                 <td align="center">Desenvolver área de Formas de Pagamento</td>
+                 <td align="center">Desenvolver CRUD de Formas de Pagamento</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -393,7 +393,7 @@ xxxx
                       <td align="center">&nbsp;</td>
                 </tr>
                 <tr>
-                 <td align="center">Desenvolver área de Entrega</td>
+                 <td align="center">Desenvolver CRUD de Pedidos</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -419,7 +419,7 @@ xxxx
                       <td align="center">&nbsp;</td>
                 </tr>
                 <tr>
-                 <td align="center">Desenvolver área de Pedidos</td>
+                 <td align="center">Desenvolver CRUD de Frota de Veículos</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
