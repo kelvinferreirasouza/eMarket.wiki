@@ -317,8 +317,8 @@ xxxx
                 <tr>
                  <td align="center">Desenvolver CRUD de Setores</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
@@ -330,8 +330,8 @@ xxxx
                 <tr>
                  <td align="center">Desenvolver CRUD de Categorias</td>
                       <td align="center">&nbsp;</td>
-                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
+                      <td align="center">X</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
                       <td align="center">&nbsp;</td>
