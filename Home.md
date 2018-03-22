@@ -117,7 +117,35 @@ xxxx
 ***
 
 ## 7. Cronograma  
-xxxx
+
+<table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
+	<tbody>
+		<tr>
+			<td><strong>FUNCIONALIDADE</strong></td>
+			<td><strong>Março</strong></td>
+			<td><strong>Abril</strong></td>
+			<td><strong>Maio</strong></td>
+			<td><strong>Junho</strong></td>
+			<td><strong>Julho</strong></td>
+			<td><strong>Agosto</strong></td>
+			<td><strong>Setembro</strong></td>
+			<td><strong>Outubro</strong></td>
+			<td><strong>Novembro</strong></td>
+			<td><strong>Dezembro</strong></td>
+		</tr>
+                <tr>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+
+                </tr>
+	</tbody>
+</table>
 
 ***
 
