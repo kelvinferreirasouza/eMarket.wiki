@@ -39,8 +39,8 @@ Este projeto tem como objetivo geral desenvolver uma aplicação totalmente _web
 ### 3.2 Objetivos Específicos
 Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
-* Analisar Sistemas com o mesmo objetivo
-* Fazer o levantamento de Requisitos
+* Analisar sistemas com o mesmo objetivo
+* Realizar o levantamento de Requisitos
 * Desenvolver o Diagrama ER
 * Aprofundar os conhecimentos na linguagem de programação PHP
 * Estudar o _Framework_ Laravel
@@ -59,6 +59,7 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 * Desenvolver integração com API de Pagamento
 * Desenvolver CRUD de Pedidos
 * Desenvolver integração com API do Correios
+* Desenvolver CRUD de Frota de Veículos
 * Desenvolver o sistema de geração de relatórios e gráficos
 * Escrever o Artigo
 
