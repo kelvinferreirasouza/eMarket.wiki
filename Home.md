@@ -145,7 +145,7 @@ xxxx
 			<td><strong>Dez</strong></td>
 		</tr>
                 <tr>
-                      <td align="center">Verificar sistemas com mesmo objetivo</td>
+                      <td align="center">Analisar sistemas com mesmo objetivo</td>
                       <td align="center">X</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
