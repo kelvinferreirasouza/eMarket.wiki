@@ -39,17 +39,28 @@ Este projeto tem como objetivo geral desenvolver uma aplicação totalmente _web
 ### 3.2 Objetivos Específicos
 Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
+* Analisar Sistemas com o mesmo objetivo
+* Fazer o levantamento de Requisitos
+* Desenvolver o Diagrama ER
 * Aprofundar os conhecimentos na linguagem de programação PHP
 * Estudar o _Framework_ Laravel
 * Estudar o _Framework_ Bootstrap
-* Estudar as APIs de pagamento
-* Estudar as APIs de redes sociais
-* Estudar a API dos Correios
+* Estudar as APIs de Pagamento
+* Estudar a API do Facebook
+* Estudar a API do Correios
 * Desenvolver o _hotsite_
 * Desenvolver a área do cliente
 * Desenvolver a área administrativa
-* Desenvolver o gerenciador de relatórios e gráficos
-* Desenvolver o Diagrama ER
+* Desenvolver CRUD de Setores
+* Desenvolver CRUD de Categorias 
+* Desenvolver CRUD de Produtos
+* Desenvolver CRUD de Cargos
+* Desenvolver CRUD de Formas de Pagamento
+* Desenvolver integração com API de Pagamento
+* Desenvolver CRUD de Pedidos
+* Desenvolver integração com API do Correios
+* Desenvolver o sistema de geração de relatórios e gráficos
+* Escrever o Artigo
 
 ***
 
