@@ -265,7 +265,7 @@ xxxx
                 <tr>
                  <td align="center">Desenvolver Rotas e Migrations no Laravel</td>
                       <td>&nbsp;</td>
-                      <td>&nbsp;</td>
+                      <td align="center">X</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
@@ -279,7 +279,7 @@ xxxx
                  <td align="center">Desenvolver o Hotsite</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
-                      <td>&nbsp;</td>
+                      <td align="center">X</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
@@ -291,7 +291,7 @@ xxxx
                 <tr>
                  <td align="center">Desenvolver CRUD da Área Administrativa</td>
                       <td>&nbsp;</td>
-                      <td>&nbsp;</td>
+                      <td align="center">X</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
@@ -305,7 +305,7 @@ xxxx
                  <td align="center">Desenvolver CRUD da Área do Cliente</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
-                      <td>&nbsp;</td>
+                      <td align="center">X</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
                       <td>&nbsp;</td>
