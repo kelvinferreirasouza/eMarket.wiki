@@ -1,5 +1,3 @@
-![](http://www.senacrs.com.br/imagens/logo_fecomercio_senac.png)
-
 # **Título**
 <p align="center">
 <img src="http://oi65.tinypic.com/2q99ua8.jpg" width="260" height="200;"></p>
