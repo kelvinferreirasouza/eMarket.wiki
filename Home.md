@@ -19,7 +19,7 @@
 
 A cada dia que passa, mais pessoas procuram por soluções tecnológicas que possam agilizar as tarefas do seu dia-a-dia, tanto o público jovem quanto o público com idade mais avançada, principalmente aqueles que possuem problemas de locomoção e que dependem da ajuda de familiares para navegar na internet e realizar compras. 
 
-Levando estes fatos em consideração, o objetivo deste projeto é tornar a experiência de usuário (UX) o mais simples possível, para que, qualquer usuário leigo consiga utilizar o sistema e realizar suas compras sem qualquer problema. Bem como, atender a necessidade de estabelecimentos que precisam de um _e-commerce_ para divulgar seu negócio e alavancar suas vendas, possibilitando aos clientes realizar seus pedidos no site e receber as compras em sua residência sem a necessidade do deslocamento.</p>  
+Levando estes fatos em consideração, o objetivo deste projeto é tornar a experiência de usuário (UX) o mais simples possível, para que, qualquer usuário leigo consiga utilizar o sistema e realizar suas compras sem qualquer problema. Bem como, atender a necessidade de estabelecimentos que precisam de um _e-commerce_ para divulgar seu negócio e alavancar suas vendas, possibilitando aos clientes realizar seus pedidos no site e receber as compras em sua residência sem a necessidade de deslocamento.</p>  
 
 ***
 
