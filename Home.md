@@ -15,17 +15,17 @@
 
 ## 1. Introdução  
 
-<p align="justify">Atualmente as compras online estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida dos brasileiros. Para acompanhar este crescimento, a indústria de varejo, necessita de sistemas online cada vez mais completos e organizados que ofereçam uma experiência com maior conforto e simplicidade aos seus clientes.     
+<p align="justify">Atualmente as compras online estão crescendo exponêncialmente após a popularização da internet e está cada vez mais presente na vida dos brasileiros. Para acompanhar este crescimento, a indústria de varejo, necessita de sistemas online cada vez mais completos e organizados que ofereçam uma experiência com maior conforto e simplicidade aos seus clientes.     
 
-A cada dia que passa, mais pessoas procuram por soluções tecnológicas que possam agilizar as tarefas do seu dia-a-dia, tanto o público jovem quanto o público com uma idade mais avançada, principalmente aqueles que possuem problemas de locomoção e que dependiam da ajuda de familiares para navegar na internet e realizar compras. 
+A cada dia que passa, mais pessoas procuram por soluções tecnológicas que possam agilizar as tarefas do seu dia-a-dia, tanto o público jovem quanto o público com idade mais avançada, principalmente aqueles que possuem problemas de locomoção e que dependem da ajuda de familiares para navegar na internet e realizar compras. 
 
-Levando estes fatos em consideração, o objetivo deste projeto é tornar a experiência de usuário (UX) o mais simplificada possível, para que, qualquer usuário leigo consiga utilizar o sistema e realizar suas compras sem qualquer problema. Além de atender a necessidade de estabelecimentos que precisam de um _e-commerce_ para divulgar e alavancar suas vendas, possibilitando aos seus clientes realizarem seus pedidos no site e receber suas compras em sua residência sem a necessidade de deslocamento.</p>  
+Levando estes fatos em consideração, o objetivo deste projeto é tornar a experiência de usuário (UX) o mais simples possível, para que, qualquer usuário leigo consiga utilizar o sistema e realizar suas compras sem qualquer problema. Bem como, atender a necessidade de estabelecimentos que precisam de um _e-commerce_ para divulgar e alavancar suas vendas, possibilitando aos seus clientes realizar seus pedidos no site e receber suas compras em sua residência sem a necessidade do deslocamento.</p>  
 
 ***
 
 ## 2. Motivação / Justificativa  
 
-<p align="justify">Ciente de que os canais de televendas e suporte ao cliente muitas vezes não conseguem suprir a demanda e não oferecem um número satisfatório de informações, além de terem tendência a sofrer problemas operacionais e comprometimento da equipe o que afeta diretamente a resposta ao cliente, pensou-se em desenvolver uma plataforma digital que visa facilitar o acesso a estas informações de forma organizada e centralizada, criando um ambiente mais agradável para que os clientes possam realizar suas compras sem saírem de casa.</p>  
+<p align="justify">Ciente que, os canais de televendas e suporte ao cliente muitas vezes não conseguem suprir a demanda e não oferecem um número satisfatório de informações, além de terem tendência a sofrer problemas operacionais e comprometimento da equipe o que afeta diretamente a resposta ao cliente, pensou-se em desenvolver uma plataforma digital que visa facilitar o acesso a estas informações de forma organizada e centralizada, criando um ambiente mais agradável para que os clientes possam realizar suas compras sem saírem de casa.</p>  
 
 ***
 
