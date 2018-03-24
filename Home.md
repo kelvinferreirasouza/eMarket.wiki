@@ -30,9 +30,9 @@ Levando estes fatos em consideração, o objetivo deste projeto é tornar a expe
 ***
 
 ## 3. Objetivos  
-### 3.1 Objetivos Gerais
+### 3.1 Objetivo Geral
 
-Este projeto tem como objetivo geral desenvolver uma aplicação totalmente _web_ que facilite o processo de vendas de Supermercados
+Este projeto tem como objetivo geral tornar a experiência de usuário (UX) o mais simples possível, para que, qualquer usuário leigo consiga utilizar o sistema e realizar suas compras sem qualquer problema. Bem como, atender a necessidade de estabelecimentos que precisam de um _e-commerce_ para divulgar seu negócio e alavancar suas vendas, possibilitando aos clientes realizar seus pedidos no _site_ e receber as compras em sua residência sem a necessidade de deslocamento.
 
 ### 3.2 Objetivos Específicos
 Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
