@@ -111,7 +111,7 @@ A seguir serão apresentados os requisitos não funcionais:
 
 ## 5. Diagrama ER
 
-![](http://oi65.tinypic.com/k04m80.jpg)
+<a href="http://oi65.tinypic.com/k04m80.jpg"><img src="http://oi65.tinypic.com/k04m80.jpg" alt="Diagrama ER">
 
 ***
 
