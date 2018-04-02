@@ -480,7 +480,3 @@ A seguir serão apresentados os requisitos não funcionais:
 
 Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
 [Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
-
-## 9. Referências
-
-xxxx
