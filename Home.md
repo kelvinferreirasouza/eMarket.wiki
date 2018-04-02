@@ -32,7 +32,7 @@ Levando estes fatos em consideração, o objetivo deste projeto é tornar a expe
 ## 3. Objetivos  
 ### 3.1 Objetivo Geral
 
-<p align="justify">Este projeto tem como objetivo geral tornar a experiência de usuário (UX) o mais simples possível, para que, qualquer usuário leigo consiga utilizar o sistema e realizar suas compras sem qualquer problema. Bem como, atender a necessidade de estabelecimentos que precisam de um <i>e-commerce</i> para divulgar seu negócio e alavancar suas vendas, possibilitando aos clientes realizar seus pedidos no <i>site</i> e receber as compras em sua residência sem a necessidade de deslocamento.</p>
+<p align="justify">Este projeto tem como objetivo geral atender a necessidade de estabelecimentos que precisam de um <i>e-commerce</i> para divulgar seu negócio e alavancar suas vendas, possibilitando aos clientes realizar seus pedidos no <i>site</i> e receber as compras em sua residência sem a necessidade de deslocamento.</p>
 
 ### 3.2 Objetivos Específicos
 Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
