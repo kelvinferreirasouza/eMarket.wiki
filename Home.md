@@ -134,7 +134,7 @@ A seguir serão apresentados os requisitos não funcionais:
 <table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
   <tbody>
     <tr>
-      <td><strong>Atividade</strong></td>
+      <td align="center"><strong>Atividade</strong></td>
       <td><strong>Mar</strong></td>
       <td><strong>Abr</strong></td>
       <td><strong>Mai</strong></td>
