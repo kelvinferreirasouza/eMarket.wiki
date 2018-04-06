@@ -71,14 +71,15 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 
 A seguir serão apresentados os requisitos funcionais:
 
-* **[RF 001] Cadastrar Empresa**  
-* **[RF 002] Cadastrar Funcionários**    
+* **[RF 001] Gerenciar Empresas**   
+ O gerenciamento de empresas é onde teremos os cadastros da matriz e suas filiais tais como opções para editar, cadastrar e excluir.
+* **[RF 002] Gerenciar Pessoas**    
+O gerenciamento de pessoas será utilizado para controlar o acesso a modulos do sistema e diferenciar funcionários de clientes 
 * **[RF 003] Cadastrar Marcas**  
 * **[RF 004] Cadastrar Produtos**    
 * **[RF 005] Cadastrar Fornecedores**  
 * **[RF 006] Cadastrar Formas de Pagamento**  
-* **[RF 007] Cadastrar Formas de de Entrega**   
-* **[RF 008] Cadastrar Tipos de Usuário**  
+* **[RF 007] Cadastrar Formas de de Entrega** 
 * **[RF 009] Cadastrar Frota de Veículos**   
 * **[RF 010] Listar Produtos**  
 * **[RF 011] Listar Usuários**  
