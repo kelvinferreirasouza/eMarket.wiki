@@ -89,16 +89,19 @@ Neste módulo será realizado o processamento dos pedidos emitidos e a atualiza�
 * **[RF 006] Módulo de Pagamentos**  
 Este módulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
 
-* **[RF 007] Módulo de Entregas**  
+* **[RF 007] Módulo de Vendas**. 
+Este módulo vai realizar a validação dos dados de todos os módulos do pedido para poder liberar a venda e a entrega 
+
+* **[RF 008] Módulo de Entregas**  
 O módulo de entrega terá um CRUD para o gerenciamento da frota de veículos que são utilizados para a realização das entregas. 
 
-* **[RF 008] Filtros de Busca**  
+* **[RF 009] Filtros de Busca**  
 Este módulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, filtro de marca, categoria, maior preço, menor preço e mais vendidos
 
-* **[RF 009] Gerenciador de Relatórios**  
+* **[RF 010] Gerenciador de Relatórios**  
 Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo...
 
-* **[RF 010] Gerenciador de Gráficos**  
+* **[RF 011] Gerenciador de Gráficos**  
 Este gerenciador ficará encarregado de coletar informações do banco e realizar projeções em formato de gráficos.  
 
 ### 4.2 Requisitos Não Funcionais
