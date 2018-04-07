@@ -114,9 +114,7 @@ Por ser um sistema totalmente _web_ o usuário dependerá da conexão de interne
 O sistema deverá se adaptar a diferentes dispositivos com resolução e tamanho de tela diferentes  
 * **[RNF 003] O sistema deve rodar nas versões mais recentes dos principais navegadores**  
 Para poder atingir um público maior o sistema deve rodar nos principais navegadores em suas versões mais recentes
-* **[RNF 004] O sistema deve ser distribuído**  
-Para garantir a disponibilidade do sistema caso uma máquina saia fora do ar o sistema será distribuído, para que, mesmo que uma máquina falhe, não afete o total funcionamento do sistema
-* **[RNF 005] O sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**  
+* **[RNF 004] O sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**  
 Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _logs_ de todas as transações realizadas no sistema para facilitar a realização de possíveis auditorias   
 
 ***
