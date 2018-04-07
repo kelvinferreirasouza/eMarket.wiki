@@ -84,8 +84,8 @@ Neste módulo será realizado o processamento dos pedidos emitidos e a atualiza�
 * **[RF 005] Módulo de Pagamentos**  
 Este módulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
 
-* **[RF 006] Módulo de Vendas**. 
-Este módulo vai realizar a validação dos dados de todos os módulos do pedido para poder liberar a venda e a entrega 
+* **[RF 006] Módulo de Vendas**   
+Este módulo vai realizar a validação dos dados de todos os módulos do pedido para poder liberar a venda e a entrega além de alimentar as tabelas de vendas e 
 
 * **[RF 007] Módulo de Entregas**  
 O módulo de entrega terá um CRUD para o gerenciamento da frota de veículos que são utilizados para a realização das entregas. 
@@ -123,13 +123,13 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 ## 6. Tecnologias Utilizadas
 
 * PHP
-* HTML
-* CSS
+* HTML5
+* CSS3
 * Bootstrap
 * JavaScript
 * jQuery
 * Ajax
-* MYSQL
+* MySQL
 * Laravel
 
 ***
