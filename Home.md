@@ -71,25 +71,25 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 
 A seguir serão apresentados os requisitos funcionais:
 
-* **[RF 001] Modulo de Empresas**   
+* **[RF 001] Módulo de Empresas**   
 Este módulo possuirá um CRUD para a realização do cadastro da matriz e de suas filiais, tais como, funções para editar, cadastrar e excluir.
 
-* **[RF 002] Modulo de Pessoas**    
+* **[RF 002] Módulo de Pessoas**    
 A função deste modulo é gerenciar as pessoas do sistema, por intermedio do CRUD será possível a realização do cadastro de clientes, funcionários, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões. Este módulo também contribuirá para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.
 
-* **[RF 003] Modulo de Produtos**  
+* **[RF 003] Módulo de Produtos**  
 O módulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc.. Além de possuir controle de estoque e acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
 
-* **[RF 004] Modulo de Fornecedores**   
+* **[RF 004] Módulo de Fornecedores**   
 Este módulo conterá os registros dos fornecedores das mercadorias comercializadas, tais como, seus dados cadastrais e de contato.
 
-* **[RF 005] Modulo de Pedidos**  
+* **[RF 005] Módulo de Pedidos**  
 Neste módulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
 
-* **[RF 006] Modulo de Pagamentos**  
+* **[RF 006] Módulo de Pagamentos**  
 Este módulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
 
-* **[RF 007] Modulo de Entregas**  
+* **[RF 007] Módulo de Entregas**  
 O módulo de entrega terá um CRUD para o gerenciamento da frota de veículos que são utilizados para a realização das entregas. 
 
 * **[RF 008] Filtros de Busca**  
