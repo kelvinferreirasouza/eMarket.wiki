@@ -1,4 +1,6 @@
-# **Título**
+<p align="center">
+<img src="https://user-images.githubusercontent.com/22719369/29275550-e614a5be-80e1-11e7-8696-9ab7259a2255.jpg">
+
 <p align="center">
 <img src="http://oi65.tinypic.com/2q99ua8.jpg" width="260" height="200;"></p>
 
