@@ -110,6 +110,7 @@ Por ser um sistema totalmente _web_ o usuário dependerá da conexão de interne
 * **[RNF 002] O sistema deve ser responsivo**  
 O Sistema deverá se adaptar a diferentes dispositivos com resolução e tamanho de tela diferentes  
 * **[RNF 003] O sistema deve rodar nas versões mais recentes dos principais navegadores**  
+Para poder atingir um público maior o sistema deve rodar nos principais navegadores em suas versões mais recentes
 * **[RNF 004] O sistema deve ser distribuído**  
 * **[RNF 005] O sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**  
 
