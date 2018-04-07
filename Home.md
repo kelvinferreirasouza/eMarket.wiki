@@ -98,7 +98,7 @@ Este modulo possibilitará ao cliente utilizar filtros na busca de produtos, tai
 * **[RF 009] Gerenciador de Relatórios**  
 Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo...
 
-* **[RF 025] Gerenciador de Gráficos**
+* **[RF 010] Gerenciador de Gráficos**
 Este gerenciador ficará encarregado de coletar informações do banco e realizar projeções em formato de gráficos.  
 
 ### 4.2 Requisitos Não Funcionais
