@@ -78,28 +78,25 @@ A função deste modulo é gerenciar as pessoas do sistema, por intermedio do CR
 * **[RF 003] Módulo de Produtos**  
 O módulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc.. Além de possuir controle de estoque e acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
 
-* **[RF 004] Módulo de Fornecedores**   
-Este módulo conterá os registros dos fornecedores das mercadorias comercializadas, tais como, seus dados cadastrais e de contato.
-
-* **[RF 005] Módulo de Pedidos**  
+* **[RF 004] Módulo de Pedidos**  
 Neste módulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
 
-* **[RF 006] Módulo de Pagamentos**  
+* **[RF 005] Módulo de Pagamentos**  
 Este módulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
 
-* **[RF 007] Módulo de Vendas**. 
+* **[RF 006] Módulo de Vendas**. 
 Este módulo vai realizar a validação dos dados de todos os módulos do pedido para poder liberar a venda e a entrega 
 
-* **[RF 008] Módulo de Entregas**  
+* **[RF 007] Módulo de Entregas**  
 O módulo de entrega terá um CRUD para o gerenciamento da frota de veículos que são utilizados para a realização das entregas. 
 
-* **[RF 009] Filtros de Busca**  
+* **[RF 008] Filtros de Busca**  
 Este módulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, filtro de marca, categoria, maior preço, menor preço e mais vendidos
 
-* **[RF 010] Gerenciador de Relatórios**  
+* **[RF 009] Gerenciador de Relatórios**  
 Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo...
 
-* **[RF 011] Gerenciador de Gráficos**  
+* **[RF 010] Gerenciador de Gráficos**  
 Este gerenciador ficará encarregado de coletar informações do banco e realizar projeções em formato de gráficos.  
 
 ### 4.2 Requisitos Não Funcionais
