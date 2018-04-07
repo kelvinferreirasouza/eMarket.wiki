@@ -71,43 +71,35 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 
 A seguir serão apresentados os requisitos funcionais:
 
-* **[RF 001] Gerenciamento de Empresas**   
+* **[RF 001] Modulo de Empresas**   
 Este modulo conterá os cadastros da matriz e suas filiais, tais como, opções para editar, cadastrar e excluir os registros.
 
-* **[RF 002] Gerenciamento de Pessoas**    
+* **[RF 002] Modulo de Pessoas**    
 A função deste modulo é gerenciar as pessoas do sistema, podendo realizar o cadastro de clientes, funcionários, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões quando necessário. Este modulo contribui também para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.
 
-* **[RF 003] Gerenciamento de Produtos**  
-O modulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc... Dependendo das permissões que o usuário possui ele também poderá ter acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
+* **[RF 003] Modulo de Produtos**  
+O modulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc.. Além de possuir controle de estoque e acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
 
-* **[RF 004] Gerenciamento de Fornecedores**   
+* **[RF 004] Modulo de Fornecedores**   
 Este modulo conterá os registros dos fornecedores das mercadorias comercializadas, tais como, seus dados cadastrais e de contato.
 
-* **[RF 005] Gerenciamento de Pedidos**  
-Neste modulo será realizado o processamento dos pedidos emitidos e será responsável por solicitar do modulo de pagamento a confirmação para dar continuidade ou não ao envio do pedido.]
+* **[RF 005] Modulo de Pedidos**  
+Neste modulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
 
-* **[RF 006] Gerenciamento de Pagamentos**  
-Este modulo será o responsável por realizar a conexão com a API de pagamento e enviar os dados do pedido para a empresa. 
+* **[RF 006] Modulo de Pagamentos**  
+Este modulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
 
-* **[RF 006] Cadastrar Formas de Pagamento**  
-* **[RF 007] Cadastrar Formas de de Entrega** 
-* **[RF 009] Cadastrar Frota de Veículos**   
-* **[RF 010] Listar Produtos**  
-* **[RF 011] Listar Usuários**  
-* **[RF 012] Listar Vendas**  
-* **[RF 013] Listar Entregas**      
-* **[RF 014] Listar Frota de Veículos**  
-* **[RF 015] Permitir pesquisa por filtro de preço**  
-* **[RF 016] Permitir pesquisa por filtro de categoria**  
-* **[RF 017] Permitir pesquisa por filtro de marca**  
-* **[RF 018] Permitir pesquisa por filtro de produtos mais vendidos**  
-* **[RF 019] Permitir pesquisa por filtro de maior e menor preço**  
-* **[RF 020] Gerar Relatório de Vendas**  
-* **[RF 021] Gerar Relatório de Estoque**
-* **[RF 022] Gerar Relatório de Produtos com Estoque Mínimo**
-* **[RF 023] Gerar Relatório dos Produtos Mais Vendidos**    
-* **[RF 024] Gerar Relatório de Clientes que mais compram**  
-* **[RF 025] Gerar Gráfico de Vendas**  
+* **[RF 007] Modulo de Entregas**  
+O modulo de entrega terá um CRUD para o gerenciamento da frota de veículos que são utilizados para a realização das entregas. 
+
+* **[RF 008] Filtros de Busca**  
+Este modulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, filtro de marca, categoria, maior preço, menor preço e mais vendidos
+
+* **[RF 009] Gerenciador de Relatórios**  
+Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo...
+
+* **[RF 025] Gerenciador de Gráficos**
+Este gerenciador ficará encarregado de coletar informações do banco e realizar projeções em formato de gráficos.  
 
 ### 4.2 Requisitos Não Funcionais
 
