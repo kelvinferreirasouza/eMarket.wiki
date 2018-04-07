@@ -55,6 +55,7 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 * Desenvolver CRUD de Formas de Pagamento
 * Desenvolver integração com API de Pagamento
 * Desenvolver CRUD de Pedidos
+* Desenvolver o compartilhamento de pedidos com familiares
 * Desenvolver integração com API do Correios
 * Desenvolver CRUD de Frota de Veículos
 * Desenvolver sistema de controle de permissões
