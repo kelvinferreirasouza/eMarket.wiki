@@ -93,7 +93,7 @@ Este módulo terá um CRUD com as opções de pagamento e será o responsável p
 O módulo de entrega terá um CRUD para o gerenciamento da frota de veículos que são utilizados para a realização das entregas. 
 
 * **[RF 008] Filtros de Busca**  
-Este modulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, filtro de marca, categoria, maior preço, menor preço e mais vendidos
+Este módulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, filtro de marca, categoria, maior preço, menor preço e mais vendidos
 
 * **[RF 009] Gerenciador de Relatórios**  
 Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo...
@@ -108,7 +108,7 @@ A seguir serão apresentados os requisitos não funcionais:
 * **[RNF 001] O sistema deve ser _web_**  
 Por ser um sistema totalmente _web_ o usuário dependerá da conexão de internet para utilizar o mesmo
 * **[RNF 002] O sistema deve ser responsivo**  
-O Sistema deverá se adaptar a diferentes dispositivos com resolução e tamanho de tela diferentes  
+O sistema deverá se adaptar a diferentes dispositivos com resolução e tamanho de tela diferentes  
 * **[RNF 003] O sistema deve rodar nas versões mais recentes dos principais navegadores**  
 Para poder atingir um público maior o sistema deve rodar nos principais navegadores em suas versões mais recentes
 * **[RNF 004] O sistema deve ser distribuído**  
