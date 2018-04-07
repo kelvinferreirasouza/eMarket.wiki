@@ -78,10 +78,16 @@ Este modulo conterá os cadastros da matriz e suas filiais, tais como, opções 
 A função deste modulo é gerenciar as pessoas do sistema, podendo realizar o cadastro de clientes, funcionários, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões quando necessário. Este modulo contribui também para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.
 
 * **[RF 003] Gerenciamento de Produtos**  
-O modulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <strong>e-commerce</strong>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc... Dependendo das permissões que o usuário possui ele também poderá ter acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
+O modulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc... Dependendo das permissões que o usuário possui ele também poderá ter acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
 
 * **[RF 004] Gerenciamento de Fornecedores**   
 Este modulo conterá os registros dos fornecedores das mercadorias comercializadas, tais como, seus dados cadastrais e de contato.
+
+* **[RF 005] Gerenciamento de Pedidos**  
+Neste modulo será realizado o processamento dos pedidos emitidos e será responsável por solicitar do modulo de pagamento a confirmação para dar continuidade ou não ao envio do pedido.]
+
+* **[RF 006] Gerenciamento de Pagamentos**  
+Este modulo será o responsável por realizar a conexão com a API de pagamento e enviar os dados do pedido para a empresa. 
 
 * **[RF 006] Cadastrar Formas de Pagamento**  
 * **[RF 007] Cadastrar Formas de de Entrega** 
