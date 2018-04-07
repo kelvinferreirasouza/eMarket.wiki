@@ -4,12 +4,10 @@
 
 ## **<p align="center"> **eMarket - E-Commerce para Supermercados**</p>**  
 
-* ###  **Kelvin Ferreira Souza - kelvin@ferreirasouza.com**
-
-***
-
-## Orientador
-* ### **Prof. Dr. Paulo Roberto Gomes Luzzardi**
+* <b>Disciplina:</b> TCC I
+* <b>Aluno:</b> Kelvin Ferreira Souza
+* <b>Orientador:</b> Prof. Dr. Paulo Roberto Gomes Luzzardi
+* <b>Professor:</b> Me. Angelo Gonçalves Luz 
 
 ***
 
