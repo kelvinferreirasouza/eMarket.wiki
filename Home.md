@@ -107,7 +107,7 @@ A seguir serão apresentados os requisitos não funcionais:
 
 * **[RNF 001] O sistema deve ser _web_**  
 Por ser um sistema totalmente _web_ o usuário dependerá da conexão de internet para utilizar o mesmo
-* **[RNF 002] O sistema deve ser responsivo**
+* **[RNF 002] O sistema deve ser responsivo**  
 O Sistema deverá se adaptar a diferentes dispositivos com resolução e tamanho de tela diferentes  
 * **[RNF 003] O sistema deve rodar nas versões mais recentes dos principais navegadores**  
 * **[RNF 004] O sistema deve ser distribuído**  
