@@ -491,3 +491,8 @@ O - Tarefas a fazer
 
 Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
 [Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
+
+## 9. Sistemas Similares
+
+* [Delivery Treichel](https://delivery.atacadotreichel.com.br/)
+* [Mago Drive](https://www.magodrive.com.br/)
