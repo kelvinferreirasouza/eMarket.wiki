@@ -71,13 +71,18 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 
 A seguir serão apresentados os requisitos funcionais:
 
-* **[RF 001] Gerenciar Empresas**   
- O gerenciamento de empresas é onde teremos os cadastros da matriz e suas filiais tais como opções para editar, cadastrar e excluir.
-* **[RF 002] Gerenciar Pessoas**    
-O gerenciamento de pessoas será utilizado para controlar o acesso a modulos do sistema e diferenciar funcionários de clientes 
-* **[RF 003] Cadastrar Marcas**  
-* **[RF 004] Cadastrar Produtos**    
-* **[RF 005] Cadastrar Fornecedores**  
+* **[RF 001] Gerenciamento de Empresas**   
+O sistema irá possuir os cadastros da matriz e suas filiais tais como opções para editar, cadastrar e excluir os registros.
+
+* **[RF 002] Gerenciamento de Pessoas**    
+A função deste CRUD é gerenciar as pessoas do sistema, podendo realizar o cadastro de funcionários, clientes, tipos de pessoas e cargos, além de realizar alterações no perfil e caso seja necessário a exclusão da pessoa. Contribui também para o controle de acesso aos módulos do sistema com base no tipo de pessoa e no cargo cadastrado.
+
+* **[RF 003] Gerenciamento de Produtos**  
+O CRUD de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <strong>e-commerce</strong>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc... Dependendo das permissões que o usuário possui ele também poderá ter acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
+
+* **[RF 004] Gerenciamento de Fornecedores** 
+Este CRUD conterá os registros dos fornecedores das mercadorias comercializadas, tais como, seus dados cadastrais e de contato.
+
 * **[RF 006] Cadastrar Formas de Pagamento**  
 * **[RF 007] Cadastrar Formas de de Entrega** 
 * **[RF 009] Cadastrar Frota de Veículos**   
