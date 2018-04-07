@@ -75,16 +75,16 @@ A seguir serão apresentados os requisitos funcionais:
 Este modulo conterá os cadastros da matriz e suas filiais, tais como, opções para editar, cadastrar e excluir os registros.
 
 * **[RF 002] Modulo de Pessoas**    
-<p align="justify">A função deste modulo é gerenciar as pessoas do sistema, podendo realizar o cadastro de clientes, funcionários, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões quando necessário. Este modulo contribui também para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.</p>
+A função deste modulo é gerenciar as pessoas do sistema, podendo realizar o cadastro de clientes, funcionários, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões quando necessário. Este modulo contribui também para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.
 
 * **[RF 003] Modulo de Produtos**  
-<p align="justify">O modulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc.. Além de possuir controle de estoque e acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.</p>
+O modulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc.. Além de possuir controle de estoque e acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
 
 * **[RF 004] Modulo de Fornecedores**   
 Este modulo conterá os registros dos fornecedores das mercadorias comercializadas, tais como, seus dados cadastrais e de contato.
 
 * **[RF 005] Modulo de Pedidos**  
-<p align="justify">Neste modulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.</p>
+Neste modulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
 
 * **[RF 006] Modulo de Pagamentos**  
 Este modulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
@@ -96,7 +96,7 @@ O modulo de entrega terá um CRUD para o gerenciamento da frota de veículos que
 Este modulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, filtro de marca, categoria, maior preço, menor preço e mais vendidos
 
 * **[RF 009] Gerenciador de Relatórios**  
-<p align="justify">Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo...</p>
+Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo...
 
 * **[RF 010] Gerenciador de Gráficos**
 Este gerenciador ficará encarregado de coletar informações do banco e realizar projeções em formato de gráficos.  
