@@ -72,10 +72,10 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 A seguir serão apresentados os requisitos funcionais:
 
 * **[RF 001] Modulo de Empresas**   
-Este modulo conterá os cadastros da matriz e suas filiais, tais como, opções para editar, cadastrar e excluir os registros.
+Este modulo possuirá um CRUD para a realização do cadastro da matriz e de suas filiais, tais como, funções para editar, cadastrar e excluir.
 
 * **[RF 002] Modulo de Pessoas**    
-A função deste modulo é gerenciar as pessoas do sistema, podendo realizar o cadastro de clientes, funcionários, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões quando necessário. Este modulo contribui também para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.
+A função deste modulo é gerenciar as pessoas do sistema, por intermedio do CRUD será possível a realização do cadastro de clientes, funcionários, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões. Este modulo também contribuirá para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.
 
 * **[RF 003] Modulo de Produtos**  
 O modulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc.. Além de possuir controle de estoque e acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
