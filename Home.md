@@ -112,8 +112,8 @@ O Sistema deverá se adaptar a diferentes dispositivos com resolução e tamanho
 * **[RNF 003] O sistema deve rodar nas versões mais recentes dos principais navegadores**  
 Para poder atingir um público maior o sistema deve rodar nos principais navegadores em suas versões mais recentes
 * **[RNF 004] O sistema deve ser distribuído**  
-* **[RNF 005] O sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**
-Para oferecer um nivel de segurança maior para o sistema deve-se armazenar os logs de todas as alterações feitas no sistema, facilitando possíveis auditorias   
+* **[RNF 005] O sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**  
+Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _logs_ de todas as transações realizadas no sistema para facilitar a realização de possíveis auditorias   
 
 ***
 
