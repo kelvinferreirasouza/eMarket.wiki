@@ -196,7 +196,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
                 <tr>
                       <td align="center">Aprofundar os conhecimentos em PHP</td>
                      <td align="center" name="marco">&nbsp;</td>
-                      <td align="center" name="abril">O</td>
+                      <td align="center" name="abril">X</td>
                       <td align="center" name="maio">&nbsp;</td>
                       <td align="center" name="junho">&nbsp;</td>
                       <td align="center" name="julho">&nbsp;</td>
@@ -209,7 +209,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
                 <tr>
                  <td align="center">Estudar Framework Laravel</td>
                       <td align="center" name="marco">&nbsp;</td>
-                      <td align="center" name="abril">O</td>
+                      <td align="center" name="abril">X</td>
                       <td align="center" name="maio">&nbsp;</td>
                       <td align="center" name="junho">&nbsp;</td>
                       <td align="center" name="julho">&nbsp;</td>
@@ -222,7 +222,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
                 <tr>
                  <td align="center">Estudar Framework Bootstrap</td>
                       <td align="center" name="marco">&nbsp;</td>
-                      <td align="center" name="abril">O</td>
+                      <td align="center" name="abril">X</td>
                       <td align="center" name="maio">&nbsp;</td>
                       <td align="center" name="junho">&nbsp;</td>
                       <td align="center" name="julho">&nbsp;</td>
@@ -248,7 +248,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
                 <tr>
                  <td align="center">Desenvolver CRUD da Área Administrativa</td>
                       <td align="center" name="marco">&nbsp;</td>
-                      <td align="center" name="abril">O</td>
+                      <td align="center" name="abril">X</td>
                       <td align="center" name="maio">&nbsp;</td>
                       <td align="center" name="junho">&nbsp;</td>
                       <td align="center" name="julho">&nbsp;</td>
