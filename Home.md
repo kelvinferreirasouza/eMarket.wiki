@@ -59,6 +59,7 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 * Desenvolver CRUD de Pedidos
 * Desenvolver o compartilhamento de pedidos com familiares
 * Desenvolver integração com API do Correios
+* Desenvolver integração com API do Facebook
 * Desenvolver CRUD de Frota de Veículos
 * Desenvolver sistema de controle de permissões
 * Desenvolver sistema de geração de relatórios e gráficos
