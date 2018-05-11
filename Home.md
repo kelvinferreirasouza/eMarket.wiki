@@ -388,12 +388,24 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
                       <td align="center" name="novembro">&nbsp;</td>
                       <td align="center" name="dezembro">&nbsp;</td>
                 </tr>  
+                 <td align="center">Desenvolver Integração API Facebook</td>
+                     <td align="center" name="marco">&nbsp;</td>
+                      <td align="center" name="abril">&nbsp;</td>
+                      <td align="center" name="maio"><b>**</b></td>
+                      <td align="center" name="junho">&nbsp;</td>
+                      <td align="center" name="julho">&nbsp;</td>
+                      <td align="center" name="agosto">&nbsp;</td>
+                      <td align="center" name="setembro">&nbsp;</td>
+                      <td align="center" name="outubro">&nbsp;</td>
+                      <td align="center" name="novembro">&nbsp;</td>
+                      <td align="center" name="dezembro">&nbsp;</td>
+                </tr> 
                 <tr>
                  <td align="center">Desenvolver CRUD de Frota de Veículos</td>
                       <td align="center" name="marco">&nbsp;</td>
                       <td align="center" name="abril">&nbsp;</td>
                       <td align="center" name="maio">&nbsp;</td>
-                      <td align="center" name="junho">X</td>
+                      <td align="center" name="junho"><b>**</b></td>
                       <td align="center" name="julho">&nbsp;</td>
                       <td align="center" name="agosto">&nbsp;</td>
                       <td align="center" name="setembro">&nbsp;</td>
