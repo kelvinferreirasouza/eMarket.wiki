@@ -523,10 +523,10 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ### Legenda
 
-✔️   - Tarefas realizadas
-**  - Tarefas em andamento  
-X   - Tarefas a fazer
-!!  - Tarefas atrasadas 
+✔️   - Tarefas realizadas  
+**  - Tarefas em andamento   
+X   - Tarefas a fazer  
+!!  - Tarefas atrasadas   
 
 
 ***
