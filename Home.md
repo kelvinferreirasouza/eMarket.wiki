@@ -406,7 +406,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
                       <td align="center" name="marco">&nbsp;</td>
                       <td align="center" name="abril">&nbsp;</td>
                       <td align="center" name="maio">&nbsp;</td>
-                      <td align="center" name="junho"><b>**</b></td>
+                      <td align="center" name="junho"><b>X</b></td>
                       <td align="center" name="julho">&nbsp;</td>
                       <td align="center" name="agosto">&nbsp;</td>
                       <td align="center" name="setembro">&nbsp;</td>
