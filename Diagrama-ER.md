@@ -1,3 +1,3 @@
 ## Diagrama ER
 
-<a href="http://oi65.tinypic.com/k04m80.jpg"><img src="http://oi65.tinypic.com/k04m80.jpg" alt="Diagrama ER">
+<a href="https://image.ibb.co/dtyKDy/Diagrama_ER.png"><img src="https://image.ibb.co/dtyKDy/Diagrama_ER.png" alt="Diagrama ER">
