@@ -124,7 +124,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ## 5. Diagrama ER
 
-<a href="http://oi68.tinypic.com/30rlhkm.jpg"><img src="http://oi68.tinypic.com/30rlhkm.jpg" alt="Diagrama ER">
+<a href="https://image.ibb.co/mt9Oqd/Diagrama_ER.png"><img src="https://image.ibb.co/mt9Oqd/Diagrama_ER.png" alt="Diagrama ER">
 
 ***
 
