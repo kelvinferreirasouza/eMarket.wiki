@@ -128,7 +128,13 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ***
 
-## 6. Tecnologias Utilizadas
+## 6. Diagrama de Caso de Uso
+
+<a href="https://image.ibb.co/iOuHGJ/Diagrama_Casos_de_Uso.png"><img src="https://image.ibb.co/iOuHGJ/Diagrama_Casos_de_Uso.png" alt="Diagrama de Caso de Uso">
+
+***
+
+## 7. Tecnologias Utilizadas
 
 * PHP
 * HTML5
@@ -142,7 +148,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ***
 
-## 7. Cronograma  
+## 8. Cronograma  
 
 <table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
     <tbody>
@@ -562,12 +568,12 @@ X   - Tarefas a fazer
 
 ***
 
-## 8. Gerenciamento do Projeto
+## 9. Gerenciamento do Projeto
 
 Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
 [Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
 
-## 9. Sistemas Similares
+## 10. Sistemas Similares
 
 * [Delivery Treichel](https://delivery.atacadotreichel.com.br/)
 * [Mago Drive](https://www.magodrive.com.br/)
