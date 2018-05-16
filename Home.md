@@ -568,12 +568,17 @@ X   - Tarefas a fazer
 
 ***
 
-## 9. Gerenciamento do Projeto
+## 9. Implementações Futuras
+
+- Permitir compra com mais de um meio de pagamento
+- Permitir compra compartilhada
+
+## 10. Gerenciamento do Projeto
 
 Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
 [Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
 
-## 10. Sistemas Similares
+## 11. Sistemas Similares
 
 * [Delivery Treichel](https://delivery.atacadotreichel.com.br/)
 * [Mago Drive](https://www.magodrive.com.br/)
