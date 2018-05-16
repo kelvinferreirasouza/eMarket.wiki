@@ -124,13 +124,13 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ## 5. Diagrama ER
 
-<a href="https://image.ibb.co/mt9Oqd/Diagrama_ER.png"><img src="https://image.ibb.co/mt9Oqd/Diagrama_ER.png" alt="Diagrama ER">
+<a href="https://image.ibb.co/mt9Oqd/Diagrama_ER.png" target="_blank"><img src="https://image.ibb.co/mt9Oqd/Diagrama_ER.png" alt="Diagrama ER">
 
 ***
 
 ## 6. Diagrama de Caso de Uso
 
-<a href="https://image.ibb.co/iOuHGJ/Diagrama_Casos_de_Uso.png"><img src="https://image.ibb.co/iOuHGJ/Diagrama_Casos_de_Uso.png" alt="Diagrama de Caso de Uso">
+<a href="https://image.ibb.co/iOuHGJ/Diagrama_Casos_de_Uso.png" target="_blank"><img src="https://image.ibb.co/iOuHGJ/Diagrama_Casos_de_Uso.png" alt="Diagrama de Caso de Uso">
 
 ***
 
