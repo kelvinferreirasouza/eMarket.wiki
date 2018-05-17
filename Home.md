@@ -286,8 +286,8 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center">Estudar a API do Facebook</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio"><b>X</b></td>
-            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="maio"><b>**</b></td>
+            <td align="center" name="junho">X</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
@@ -338,8 +338,8 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center">Desenvolver CRUD de Sub-Categorias</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio"><b>✔️</b></td>
-            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="maio"><b>&nbsp;</b></td>
+            <td align="center" name="junho">✔️</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
@@ -351,8 +351,8 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center">Desenvolver CRUD de Cargos</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">✔️</td>
-            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">✔️</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
@@ -364,8 +364,8 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center">Desenvolver CRUD de Formas de Pagamento</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">✔️</td>
-            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">✔️</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
@@ -377,8 +377,8 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center">Desenvolver CRUD de Marcas</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">✔️</td>
-            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">✔️</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
@@ -390,9 +390,9 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center">Desenvolver CRUD de Unidades</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">✔️</td>
+            <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="julho">✔️</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
@@ -403,9 +403,9 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center">Desenvolver CRUD de Fornecedores</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">**</td>
+            <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="julho">X</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
@@ -416,9 +416,9 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center">Desenvolver Integração API Facebook</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio"><b>X</b></td>
+            <td align="center" name="maio"><b>&nbsp;</b></td>
             <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="julho">X</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
@@ -430,8 +430,8 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho"><b>X</b></td>
-            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="junho"><b>&nbsp;</b></td>
+            <td align="center" name="julho">X</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
@@ -443,8 +443,8 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">X</td>
-            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">X</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
@@ -456,9 +456,9 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">X</td>
+            <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="agosto">X</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
@@ -469,9 +469,9 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">X</td>
+            <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="agosto">X</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
@@ -482,40 +482,40 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">X</td>
-            <td align="center" name="julho">X</td>
-            <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">X</td>
+            <td align="center" name="setembro">X</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>   
-        <tr>
-            <td align="center">Desenvolver sistema de controle de permissões</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">X</td>
-            <td align="center" name="agosto">X</td>
-            <td align="center" name="setembro">X</td>
-            <td align="center" name="outubro">X</td>
-            <td align="center" name="novembro">&nbsp;</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr>                             
         <tr>
             <td align="center">Desenvolver integração com API de Pagamento</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">X</td>
+            <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">X</td>
             <td align="center" name="setembro">X</td>
-            <td align="center" name="outubro">&nbsp;</td>
+            <td align="center" name="outubro">X</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
+        <tr>
+            <td align="center">Desenvolver sistema de controle de permissões</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">X</td>
+            <td align="center" name="outubro">X</td>
+            <td align="center" name="novembro">X</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr>                             
         <tr>
             <td align="center">Desenvolver integração com API do Correios</td>
             <td align="center" name="marco">&nbsp;</td>
@@ -523,8 +523,8 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">X</td>
-            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">X</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
