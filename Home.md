@@ -286,7 +286,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center">Estudar a API do Facebook</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio"><b>**</b></td>
+            <td align="center" name="maio"><b>✔️</b></td>
             <td align="center" name="junho">X</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
