@@ -485,7 +485,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">X</td>
-            <td align="center" name="setembro">X</td>
+            <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
