@@ -124,7 +124,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ## 5. Diagrama de Casos de Uso
 
-<a href="https://image.ibb.co/cbhiT8/Diagrama_de_Casos_de_Uso.png" target="_blank"><img src="https://image.ibb.co/cbhiT8/Diagrama_de_Casos_de_Uso.png" alt="Diagrama de Caso de Uso">
+<a href="https://image.ibb.co/jP8id8/Diagram_ER_19_05.png" target="_blank"><img src="https://image.ibb.co/jP8id8/Diagram_ER_19_05.png" alt="Diagrama de Caso de Uso">
 
 ***
 
