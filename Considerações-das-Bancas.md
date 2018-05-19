@@ -5,7 +5,7 @@ Banca 1:
 - Adicionar Logo do Senac
 Foi adicionado a wiki.
 
-- Quais os tipos de usuários do sistema?
+- Quais os tipos de usuários do sistema?  
 Será utilizado 3 tipos: Administrador, Gerente e Funcionário.
 
 <b>Prof. Gladmir</b>
