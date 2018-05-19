@@ -1,6 +1,6 @@
 Banca 1:
 
-Prof. Angelo
+<b>Prof. Angelo</b>
 
 - Adicionar Logo do Senac
 Foi adicionado a wiki.
@@ -8,7 +8,7 @@ Foi adicionado a wiki.
 - Quais os tipos de usuários do sistema?
 Será utilizado 3 tipos: Administrador, Gerente e Funcionário.
 
-Prof. Gladmir
+<b>Prof. Gladmir</b>
 
 - Permitir compra com mais de um meio de pagamento
 - Permitir compra compartilhada (sistema calcula divisão do frete)
