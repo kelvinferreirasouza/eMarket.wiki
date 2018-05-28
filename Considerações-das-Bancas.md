@@ -17,3 +17,10 @@ Foi discutido com o Prof. Orientador e ficou decidido que estas sugestões são 
 
 ----------------------------
 
+Banca 2:
+
+<b>Prof. Gladmir</b>
+
+- Alterar a "seta" que faz associação entre os atores no Diagrama de Caso de Uso. 
+Foi realizada a correção no diagrama.
+
