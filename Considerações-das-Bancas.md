@@ -21,6 +21,6 @@ Banca 2:
 
 <b>Prof. Gladmir</b>
 
-- Alterar a "seta" que faz associação entre os atores no Diagrama de Caso de Uso. 
+- Alterar a "seta" que faz associação entre os atores no Diagrama de Caso de Uso.   
 Foi realizada a correção no diagrama.
 
