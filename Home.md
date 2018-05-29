@@ -58,7 +58,7 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 * Desenvolver CRUD de Formas de Pagamento 
 * Desenvolver CRUD de Marcas
 * Desenvolver CRUD de Unidades
-* Desenvolver CRUD de Frota de Veículos
+* Desenvolver CRUD de Veículos
 * Desenvolver CRUD de Pedidos  
 * Desenvolver CRUD de Fornecedores  
 * Desenvolver integração com API de Pagamento  
@@ -96,7 +96,7 @@ Este módulo terá um CRUD com as opções de pagamento e será o responsável p
 Este módulo vai realizar a validação dos dados de todos os módulos do pedido para poder liberar a venda e a entrega além de alimentar as tabelas de vendas. 
 
 * **[RF 007] Módulo de Entregas**  
-O módulo de entrega terá um CRUD para o gerenciamento da frota de veículos que são utilizados para a realização das entregas. 
+O módulo de entrega terá um CRUD para o gerenciamento de veículos que são utilizados para a realização das entregas. 
 
 * **[RF 008] Filtros de Busca**  
 Este módulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, filtro de marca, categoria, maior preço, menor preço e mais vendidos.
@@ -426,12 +426,12 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
             <td align="center" name="dezembro">&nbsp;</td>
         </tr> 
         <tr>
-            <td align="center">Desenvolver CRUD de Frota de Veículos</td>
+            <td align="center">Desenvolver CRUD de Veículos</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho"><b>&nbsp;</b></td>
-            <td align="center" name="julho">X</td>
+            <td align="center" name="julho">✔️</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
