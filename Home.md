@@ -591,10 +591,6 @@ O e-commerce no Brasil obteve um faturamento de R$ 21 bilhões só no primeiro s
 
 O mercado de e-commerce continua ganhando destaque na economia brasileira e deve crescer 12%, movimentando R$ 53,5 bilhões em 2018. As projeções são do relatório Webshoppers 37, divulgado pela Ebit. Mais de 60 milhões de consumidores farão compras online este ano, impulsionando o setor. [ Revista E-commerce Brasil ] 
 
-FAZENDO.....
-
-
-
 ## 13. Referências
 
 Sebrae (2017). Disponível em: < http://blog.sebrae-sc.com.br/crescimento-do-e-commerce-no-brasil-por-que-obter-um-negocio-online/ > Acesso em: 10/04/2018.
