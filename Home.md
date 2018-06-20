@@ -589,6 +589,8 @@ Segundo a Associação Brasileira de Comércio Eletrônico (ABComm), o e-commerc
 
 O e-commerce no Brasil obteve um faturamento de R$ 21 bilhões só no primeiro semestre de 2017. Isso mostra que os consumidores estão optando por mais autonomia e comodidade para comprar. [ Sebrae ]
 
+O desenvolvimento dos e-commerces levou a uma ampliação da concorrência entre as lojas virtuais, de forma a melhorar a profissionalização dos serviços e, consequentemente, aumentar as experiências positivas dos usurários que realizam suas compras. De acordo com uma pesquisa realizada pela Ebit, os e-commerces chegaram a registrar 15,3% de crescimento em seu faturamento no período de um ano. [ Portal Terra ] 
+
 O mercado de e-commerce continua ganhando destaque na economia brasileira e deve crescer 12%, movimentando R$ 53,5 bilhões em 2018. As projeções são do relatório Webshoppers 37, divulgado pela Ebit. Mais de 60 milhões de consumidores farão compras online este ano, impulsionando o setor. [ Revista E-commerce Brasil ] 
 
 ## 13. Referências
@@ -597,7 +599,6 @@ Sebrae (2017). Disponível em: < http://blog.sebrae-sc.com.br/crescimento-do-e-c
 
 Exame (2018). Disponível em: < http://www.exame.abril.com.br >. Acesso em: 19/04/2018.
 
+Portal Terra (2018). Disponível em: < https://www.terra.com.br > Acesso em 15/05/2018.
+
 Revista E-commerce Brasil (2018). Disponível em: < https://www.ecommercebrasil.com.br > Acesso em 20/06/2018.
-
-
-
