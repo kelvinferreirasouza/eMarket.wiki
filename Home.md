@@ -582,3 +582,24 @@ Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.
 
 * [Delivery Treichel](https://delivery.atacadotreichel.com.br/)
 * [Mago Drive](https://www.magodrive.com.br/)
+
+## 12. Referencial Teórico
+
+Segundo a Associação Brasileira de Comércio Eletrônico (ABComm), o e-commerce brasileiro partiu de um faturamento de R$ 18,5 bilhões em 2011 para mais de R$ 60 bilhões em 2017, ano em que alcançou 12% de crescimento. [ Exame ]
+
+O e-commerce no Brasil obteve um faturamento de R$ 21 bilhões só no primeiro semestre de 2017. Isso mostra que os consumidores estão optando por mais autonomia e comodidade para comprar. [ Sebrae ]
+
+FAZENDO.....
+
+
+
+## 13. Referencias
+
+Sebrae (2017). Disponível em: < http://blog.sebrae-sc.com.br/crescimento-do-e-commerce-no-brasil-por-que-obter-um-negocio-online/ > Acesso em: 10/04/2018
+
+Exame (2018). Disponível em: < http://www.exame.abril.com.br >. Acesso em: 19/04/2018.
+
+FAZENDO.....
+
+
+
