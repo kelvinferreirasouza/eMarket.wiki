@@ -39,7 +39,7 @@ O desenvolvimento dos <i>e-commerces</i> levou a uma ampliação da concorrênci
 
 O mercado de <i>e-commerce</i> continua ganhando destaque na economia brasileira e deve crescer 12%, movimentando R$ 53,5 bilhões em 2018. As projeções são do relatório Webshoppers 37, divulgado pela Ebit. Mais de 60 milhões de consumidores farão compras <i>online</i> este ano, impulsionando o setor. [Revista E-commerce Brasil 2018].
 
-Devido aos fatos que mostram o crescimento das compras <i>online</i>, os Supermercados, foco deste trabalho, precisam não somente acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir seus espaços, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão.</p>
+Devido aos fatos que mostram o crescimento das compras <i>online</i>, os Supermercados, foco deste trabalho, precisam não somente acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir sua área de atuação, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão.</p>
 
 ***
 
