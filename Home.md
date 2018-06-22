@@ -138,9 +138,16 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ## 5. Diagrama de Casos de Uso
 
-<p align="justify">....</p>
+A seguir temos o diagrama de casos de uso, Figura 1, onde pode-se identificar quatro atores:
+  
+* O **cliente** possui as funções de realizar e gerenciar seus pedidos, gerenciar as informações do seu perfil e visualizar os produtos.  
+* O **funcionário** poderá gerenciar os pedidos realizados pelos clientes, gerenciar as entregas e gerenciar os produtos.  
+* O **gerente** poderá gerenciar os clientes, gerenciar usuários com cargo inferior a ele, gerenciar fornecedores e gerar relatórios de vendas.  
+* O **administrador**, por sua vez, realizará todas as funções do gerente e será o responsável por cadastrar novos usuários e novos cargos de usuários.  
 
 <a href="https://image.ibb.co/fN98TJ/Diagrama_de_Caso_de_Uso.png" target="_blank"><img src="https://image.ibb.co/fN98TJ/Diagrama_de_Caso_de_Uso.png" alt="Diagrama de Caso de Uso">
+
+**Figura 1 - Diagrama de casos de uso**
 
 ***
 
