@@ -619,7 +619,13 @@ Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.
 ## 11. Sistemas Similares
 
 * [Delivery Treichel](https://delivery.atacadotreichel.com.br/)
+<p align="justify">É um Macro Mercado que fica situado em Pelotas, foi fundado em 1990 e hoje é um dos maiores comércios que estão em funcionamento na cidade. Inicialmente realizava suas vendas apenas no próprio estabelecimento e via tele-vendas, entrou para o comercio eletrônico recentemente e possibilita aos seus clientes visualizar e realizar seus pedidos online.</p>
+
 * [Mago Drive](https://www.magodrive.com.br/) 
+
+....
+
+<p align="justify">A diferença dos sistemas similares citados acima do eMarket é que o intuito do projeto após a conclusão dos itens propostos e das implementações futuras é tornar-se uma solução completa para as empresas, possibilitando compartilhar os pedidos realizados com amigos e/ou parentes, possibilitar a venda de produtos com mais de uma forma de pagamento e integrar uma ERP completa totalmente web para que as empresas não precisam utilizar outra ferramenta para gerenciar seu negócio.</p> 
 
 ## 12. Referências
 
