@@ -138,7 +138,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ## 5. Diagrama de Casos de Uso
 
-A seguir temos o diagrama de casos de uso, Figura 1, onde pode-se identificar quatro atores:
+Na Figura 1 abaixo, vemos o diagrama de casos de uso, onde pode-se identificar quatro atores:
   
 * O **cliente** possui as funções de realizar e gerenciar seus pedidos, gerenciar as informações do seu perfil e visualizar os produtos.  
 * O **funcionário** poderá gerenciar os pedidos realizados pelos clientes, gerenciar as entregas e gerenciar os produtos.  
@@ -153,7 +153,11 @@ A seguir temos o diagrama de casos de uso, Figura 1, onde pode-se identificar qu
 
 ## 6. Diagrama ER
 
+A seguir temos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. 
+
 <a href="https://image.ibb.co/jP8id8/Diagram_ER_19_05.png" target="_blank"><img src="https://image.ibb.co/jP8id8/Diagram_ER_19_05.png" alt="Diagrama ER">
+
+**Figura 2 - Diagrama ER**
 
 ***
 
