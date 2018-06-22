@@ -184,6 +184,30 @@ A seguir serão apresentadas as tecnologias utilizadas:
 
 ***
 
+## 0. Prototipagem do Sistema
+
+<p align="justify">Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 3. Conforme à Figura 3, temos o cadastro de produtos onde são colocadas as principais informações sobre cada produto.</p>
+
+<a href="https://image.ibb.co/j8BoFT/Tela_de_cadastro_de_produtos.png" target="_blank"><img src="https://image.ibb.co/j8BoFT/Tela_de_cadastro_de_produtos.png" alt="Tela de cadastro de produto">
+
+**Figura 3 - Tela de cadastro de produto**
+
+Na Figura 4 vemos a tela contendo o botão para cadastrar um novo produto, uma tabela com a listagem dos produtos cadastrados e os ícones que abrem as modais com as funções de editar, visualizar ou excluir um registro.
+
+<a href="https://image.ibb.co/diMwKo/Tela_de_listagem_de_produtos.png" target="_blank"><img src="https://image.ibb.co/diMwKo/Tela_de_listagem_de_produtos.png" alt="Tela de listagem de produto">
+
+**Figura 4 - Tela de listagem dos produtos**
+
+Na Figura 5 temos a tela contendo o formulário para o usuário logar e autenticar seu usuário no sistema
+
+<a href="https://image.ibb.co/diMwKo/Tela_de_listagem_de_produtos.png" target="_blank"><img src="https://image.ibb.co/diMwKo/Tela_de_listagem_de_produtos.png" alt="Tela de listagem de produto">
+
+**Figura 5 - Tela de autenticação de usuários**
+
+
+
+
+
 ## 9. Cronograma  
 
 <table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
