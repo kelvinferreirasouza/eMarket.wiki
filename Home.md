@@ -170,6 +170,8 @@ A seguir temos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele �
 
 ## 7. Tecnologias Utilizadas
 
+A seguir serão apresentadas as tecnologias utilizadas:
+
 * PHP
 * HTML5
 * CSS3
@@ -604,8 +606,10 @@ X   - Tarefas a fazer
 
 ## 9. Implementações Futuras
 
-- Permitir compra com mais de um meio de pagamento
-- Permitir compra compartilhada
+A seguir serão apresentadas as implementações futuras:
+
+* Permitir compra com mais de um meio de pagamento
+* Permitir compra compartilhada
 
 ## 10. Gerenciamento do Projeto
 
