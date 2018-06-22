@@ -43,12 +43,12 @@ Devido aos fatos que mostram o crescimento das compras <i>online</i>, os Superme
 
 ***
 
-## 3. Objetivos  
-### 3.1 Objetivo Geral
+## 4. Objetivos  
+### 4.1 Objetivo Geral
 
 <p align="justify">Este projeto tem como objetivo geral atender a necessidade de estabelecimentos que precisam de um <i>e-commerce</i> para divulgar seu negócio e alavancar suas vendas, possibilitando aos clientes realizar seus pedidos no <i>site</i> e receber as compras em sua residência sem a necessidade de deslocamento.</p>
 
-### 3.2 Objetivos Específicos
+### 4.2 Objetivos Específicos
 Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
 * Analisar sistemas com o mesmo objetivo
@@ -85,9 +85,9 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 
 ***
 
-## 4. Levantamento de Requisitos
+## 5. Levantamento de Requisitos
 
-### 4.1 Requisitos Funcionais
+### 5.1 Requisitos Funcionais
 
 A seguir serão apresentados os requisitos funcionais:
 
@@ -121,7 +121,7 @@ Este gerenciador será responsável por gerar relatórios que auxiliem na admini
 * **[RF 010] Gerenciador de Gráficos**  
 Este gerenciador ficará encarregado de coletar informações do banco e realizar projeções em formato de gráficos.  
 
-### 4.2 Requisitos Não Funcionais
+### 5.2 Requisitos Não Funcionais
 
 A seguir serão apresentados os requisitos não funcionais:
 
@@ -136,7 +136,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ***
 
-## 5. Diagrama de Casos de Uso
+## 6. Diagrama de Casos de Uso
 
 Na Figura 1 abaixo, vemos o diagrama de casos de uso, onde pode-se identificar quatro atores:
   
@@ -151,7 +151,7 @@ Na Figura 1 abaixo, vemos o diagrama de casos de uso, onde pode-se identificar q
 
 ***
 
-## 6. Diagrama ER
+## 7. Diagrama ER
 
 A seguir temos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. Logo abaixo temos uma lista das principais tabelas com um resumo de seu funcionamento:
 
@@ -168,7 +168,7 @@ A seguir temos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele �
 
 ***
 
-## 7. Tecnologias Utilizadas
+## 8. Tecnologias Utilizadas
 
 A seguir serão apresentadas as tecnologias utilizadas:
 
@@ -184,7 +184,7 @@ A seguir serão apresentadas as tecnologias utilizadas:
 
 ***
 
-## 8. Cronograma  
+## 9. Cronograma  
 
 <table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
     <tbody>
@@ -604,7 +604,7 @@ X   - Tarefas a fazer
 
 ***
 
-## 9. Implementações Futuras
+## 10. Implementações Futuras
 
 A seguir serão apresentadas as implementações futuras:
 
@@ -613,12 +613,12 @@ A seguir serão apresentadas as implementações futuras:
 * Permitir compra com mais de um meio de pagamento
 * Permitir compra compartilhada
 
-## 10. Gerenciamento do Projeto
+## 11. Gerenciamento do Projeto
 
 Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
 [Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
 
-## 11. Sistemas Similares
+## 12. Sistemas Similares
 
 * [Delivery Treichel](https://delivery.atacadotreichel.com.br/)
 <p align="justify">É um Macro Mercado que fica situado em Pelotas, foi fundado em 1990 e hoje é um dos maiores comércios que estão em funcionamento na cidade. Inicialmente realizava suas vendas apenas no próprio estabelecimento e via tele-vendas, entrou para o comercio eletrônico recentemente e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>.</p>
@@ -629,7 +629,7 @@ A empresa foi fundada em 1998, tendo atualmente 4 lojas físicas em Porto Alegre
 
 <p align="justify">A diferença dos sistemas similares citados acima para o <b>eMarket</b> é que o intuito do projeto após a conclusão dos itens propostos e das implementações futuras é tornar-se uma solução completa para as empresas, possibilitando compartilhar os pedidos realizados com amigos e/ou parentes, possibilitar a venda de produtos com mais de uma forma de pagamento e integrar uma ERP completa totalmente <i>web</i> para que as empresas não precisem utilizar outra ferramenta para gerenciar seu negócio.</p> 
 
-## 12. Referências
+## 13. Referências
 
 Sebrae (2017). Disponível em: < http://blog.sebrae-sc.com.br/crescimento-do-e-commerce-no-brasil-por-que-obter-um-negocio-online/ > Acesso em: 10/04/2018.
 
