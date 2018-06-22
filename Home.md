@@ -200,7 +200,7 @@ Na Figura 4 vemos a tela contendo o botão para cadastrar um novo produto, uma t
 
 Na Figura 5 temos a tela contendo o formulário para o usuário logar e autenticar seu usuário no sistema
 
-<a href="https://image.ibb.co/hgQqvT/Tela_de_Login.png" target="_blank"><img src="https://image.ibb.co/hgQqvT/Tela_de_Login.png" alt="Tela de autenticação de usuário">
+<a href="https://image.ibb.co/hgQqvT/Tela_de_Login.png" target="_blank"><img src="https://image.ibb.co/hgQqvT/Tela_de_Login.png" alt="Tela de listagem de produto">
 
 **Figura 5 - Tela de autenticação de usuários**
 
