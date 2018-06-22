@@ -188,9 +188,11 @@ A seguir serão apresentadas as tecnologias utilizadas:
 
 <p align="justify">Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 3. Conforme à Figura 3, temos o cadastro de produtos onde são colocadas as principais informações sobre cada produto.</p>
 
-<a href="https://image.ibb.co/j8BoFT/Tela_de_cadastro_de_produtos.png" target="_blank"><img src="https://image.ibb.co/j8BoFT/Tela_de_cadastro_de_produtos.png" alt="Tela de cadastro de produto">
+<a href="https://image.ibb.co/j8BoFT/Tela_de_cadastro_de_produtos.png" target="_blank"><img src="https://image.ibb.co/j8BoFT/Tela_de_cadastro_de_produtos.png" alt="Tela de cadastro de produto">  
 
 **Figura 3 - Tela de cadastro de produto**
+
+<hr></hr>
 
 Na Figura 4 vemos a tela contendo o botão para cadastrar um novo produto, uma tabela com a listagem dos produtos cadastrados e os ícones que abrem as modais com as funções de editar, visualizar ou excluir um registro.
 
@@ -198,11 +200,15 @@ Na Figura 4 vemos a tela contendo o botão para cadastrar um novo produto, uma t
 
 **Figura 4 - Tela de listagem dos produtos**
 
+<hr></hr>
+
 Na Figura 5 temos a tela contendo o formulário para o usuário logar e autenticar seu usuário no sistema
 
-<a href="https://image.ibb.co/hgQqvT/Tela_de_Login.png" target="_blank"><img src="https://image.ibb.co/hgQqvT/Tela_de_Login.png" alt="Tela de listagem de produto">
+<a href="https://image.ibb.co/b2Pm28/Tela_Login_e_Market.jpg" target="_blank"><img src="https://image.ibb.co/b2Pm28/Tela_Login_e_Market.jpg" alt="Tela de autenticação de usuário">
 
 **Figura 5 - Tela de autenticação de usuários**
+
+***
 
 ## 10. Cronograma  
 
@@ -620,7 +626,6 @@ Na Figura 5 temos a tela contendo o formulário para o usuário logar e autentic
 **  - Tarefas em andamento   
 X   - Tarefas a fazer  
 !!  - Tarefas atrasadas   
-
 
 ***
 
