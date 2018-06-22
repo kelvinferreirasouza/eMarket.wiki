@@ -184,7 +184,7 @@ A seguir serão apresentadas as tecnologias utilizadas:
 
 ***
 
-## 0. Prototipagem do Sistema
+## 9. Prototipagem do Sistema
 
 <p align="justify">Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 3. Conforme à Figura 3, temos o cadastro de produtos onde são colocadas as principais informações sobre cada produto.</p>
 
@@ -200,15 +200,11 @@ Na Figura 4 vemos a tela contendo o botão para cadastrar um novo produto, uma t
 
 Na Figura 5 temos a tela contendo o formulário para o usuário logar e autenticar seu usuário no sistema
 
-<a href="https://image.ibb.co/diMwKo/Tela_de_listagem_de_produtos.png" target="_blank"><img src="https://image.ibb.co/diMwKo/Tela_de_listagem_de_produtos.png" alt="Tela de listagem de produto">
+<a href="https://image.ibb.co/hgQqvT/Tela_de_Login.png" target="_blank"><img src="https://image.ibb.co/hgQqvT/Tela_de_Login.png" alt="Tela de autenticação de usuário">
 
 **Figura 5 - Tela de autenticação de usuários**
 
-
-
-
-
-## 9. Cronograma  
+## 10. Cronograma  
 
 <table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
     <tbody>
@@ -628,7 +624,7 @@ X   - Tarefas a fazer
 
 ***
 
-## 10. Implementações Futuras
+## 11. Implementações Futuras
 
 A seguir serão apresentadas as implementações futuras:
 
@@ -637,12 +633,12 @@ A seguir serão apresentadas as implementações futuras:
 * Permitir compra com mais de um meio de pagamento
 * Permitir compra compartilhada
 
-## 11. Gerenciamento do Projeto
+## 12. Gerenciamento do Projeto
 
 Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
 [Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
 
-## 12. Sistemas Similares
+## 13. Sistemas Similares
 
 * [Delivery Treichel](https://delivery.atacadotreichel.com.br/)
 <p align="justify">É um Macro Mercado que fica situado em Pelotas, foi fundado em 1990 e hoje é um dos maiores comércios que estão em funcionamento na cidade. Inicialmente realizava suas vendas apenas no próprio estabelecimento e via tele-vendas, entrou para o comercio eletrônico recentemente e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>.</p>
@@ -653,7 +649,7 @@ A empresa foi fundada em 1998, tendo atualmente 4 lojas físicas em Porto Alegre
 
 <p align="justify">A diferença dos sistemas similares citados acima para o <b>eMarket</b> é que o intuito do projeto após a conclusão dos itens propostos e das implementações futuras é tornar-se uma solução completa para as empresas, possibilitando compartilhar os pedidos realizados com amigos e/ou parentes, possibilitar a venda de produtos com mais de uma forma de pagamento e integrar uma ERP completa totalmente <i>web</i> para que as empresas não precisem utilizar outra ferramenta para gerenciar seu negócio.</p> 
 
-## 13. Referências
+## 14. Referências
 
 Sebrae (2017). Disponível em: < http://blog.sebrae-sc.com.br/crescimento-do-e-commerce-no-brasil-por-que-obter-um-negocio-online/ > Acesso em: 10/04/2018.
 
