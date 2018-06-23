@@ -184,7 +184,7 @@ A seguir serão apresentadas as tecnologias utilizadas:
 
 ***
 
-## 9. Prototipagem do Sistema
+## 9. Prototipação de Telas
 
 <p align="justify">Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 3. Conforme à Figura 3, temos o cadastro de produtos onde são colocadas as principais informações sobre cada produto.</p>
 
