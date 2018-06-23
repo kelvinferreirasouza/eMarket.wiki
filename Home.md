@@ -196,7 +196,7 @@ A seguir serão apresentadas as tecnologias utilizadas:
 
 Na Figura 4 vemos a tela contendo o botão para cadastrar um novo produto, uma tabela com a listagem dos produtos cadastrados e os ícones que abrem as modais com as funções de editar, visualizar ou excluir um registro.
 
-<a href="https://image.ibb.co/diMwKo/Tela_de_listagem_de_produtos.png" target="_blank"><img src="https://image.ibb.co/diMwKo/Tela_de_listagem_de_produtos.png" alt="Tela de listagem de produto">
+<a href="https://image.ibb.co/h3D7QT/Tela_Lista_Produtos.png" target="_blank"><img src="https://image.ibb.co/h3D7QT/Tela_Lista_Produtos.png" alt="Tela de listagem de produto">
 
 **Figura 4 - Tela de listagem dos produtos**
 
