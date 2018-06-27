@@ -138,7 +138,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ## 6. Diagrama de Casos de Uso
 
-Na Figura 1 abaixo, vemos o diagrama de casos de uso, onde pode-se identificar quatro atores:
+Na Figura 1 abaixo, é visto o diagrama de casos de uso, onde pode-se identificar quatro atores:
   
 * O **cliente** possui as funções de realizar e gerenciar seus pedidos, gerenciar as informações do seu perfil e visualizar os produtos.  
 * O **funcionário** poderá gerenciar os pedidos realizados pelos clientes, gerenciar as entregas e gerenciar os produtos.  
@@ -194,7 +194,7 @@ A seguir são apresentadas as tecnologias utilizadas:
 
 <hr></hr>
 
-Na Figura 4 vemos a tela contendo o botão para cadastrar um novo produto, uma tabela com a listagem dos produtos cadastrados e os ícones que abrem as modais com as funções de editar, visualizar ou excluir um registro.
+Na Figura 4 é visto a tela contendo o botão para cadastrar um novo produto, uma tabela com a listagem dos produtos cadastrados e os ícones que abrem as modais com as funções de editar, visualizar ou excluir um registro.
 
 <a href="https://image.ibb.co/dEDrkT/Listagem_de_Produtos.png" target="_blank"><img src="https://image.ibb.co/dEDrkT/Listagem_de_Produtos.png" alt="Tela com a listagem de produtos"> 
 
