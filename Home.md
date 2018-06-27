@@ -49,7 +49,7 @@ Devido aos fatos que mostram o crescimento das compras <i>online</i>, os Superme
 <p align="justify">Este projeto tem como objetivo geral atender a necessidade de estabelecimentos que precisam de um <i>e-commerce</i> para divulgar seu negócio e alavancar suas vendas, possibilitando aos clientes realizar seus pedidos no <i>site</i> e receber as compras em sua residência sem a necessidade de deslocamento.</p>
 
 ### 4.2 Objetivos Específicos
-Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
+Para chegar ao resultado esperado, os seguintes objetivos específicos são necessários:
 
 * Analisar sistemas com o mesmo objetivo
 * Realizar o levantamento de Requisitos
@@ -89,7 +89,7 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 
 ### 5.1 Requisitos Funcionais
 
-A seguir serão apresentados os requisitos funcionais:
+A seguir são apresentados os requisitos funcionais:
 
 * **[RF 001] Módulo de Empresas**   
 Este módulo possuirá um CRUD para a realização do cadastro da matriz e de suas filiais, tais como, funções para editar, cadastrar e excluir.
@@ -123,7 +123,7 @@ Este gerenciador ficará encarregado de coletar informações do banco e realiza
 
 ### 5.2 Requisitos Não Funcionais
 
-A seguir serão apresentados os requisitos não funcionais:
+A seguir são apresentados os requisitos não funcionais:
 
 * **[RNF 001] O sistema deve ser _web_**  
 Por ser um sistema totalmente _web_ o usuário dependerá da conexão de internet para utilizar o mesmo
@@ -153,11 +153,11 @@ Na Figura 1 abaixo, vemos o diagrama de casos de uso, onde pode-se identificar q
 
 ## 7. Diagrama ER
 
-A seguir temos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. Logo abaixo temos uma lista das principais tabelas com um resumo de seu funcionamento:
+A seguir tem-se o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. Logo abaixo tem-se uma lista das principais tabelas com um resumo de seu funcionamento:
 
 * **Produtos:**   armazena todos os dados necessários para venda dos produtos.
 * **Pedidos:** armazenará todos os dados do cliente que realizou a compra, valor total do pedido, forma de pagamento, frete e o <i>status</i> da compra.   
-* **Vendas:** receberá um resumo das vendas realizadas, através dela serão gerados relatórios de vendas.   
+* **Vendas:** receberá um resumo das vendas realizadas, através dela são gerados relatórios de vendas.   
 * **Cargos:** receberá os cargos dos usuários que utilizam o sistema.  
 * **Permissões:** contém as permissões de cada tipo de usuário.  
 * **Log:** é nesta tabela que ficarão salvas todas as movimentações feitas pelo usuário, por exemplo a alteração no cadastro de um produto.
@@ -170,7 +170,7 @@ A seguir temos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele �
 
 ## 8. Tecnologias Utilizadas
 
-A seguir serão apresentadas as tecnologias utilizadas:
+A seguir são apresentadas as tecnologias utilizadas:
 
 * PHP
 * HTML5
@@ -186,7 +186,7 @@ A seguir serão apresentadas as tecnologias utilizadas:
 
 ## 9. Prototipação de Telas
 
-<p align="justify">Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 3. Conforme à Figura 3, temos o cadastro de produtos onde são colocadas as principais informações sobre cada produto.</p>
+<p align="justify">Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 3. Conforme à Figura 3, tem-se o cadastro de produtos onde são colocadas as principais informações sobre cada produto.</p>
 
 <a href="https://image.ibb.co/j8BoFT/Tela_de_cadastro_de_produtos.png" target="_blank"><img src="https://image.ibb.co/j8BoFT/Tela_de_cadastro_de_produtos.png" alt="Tela de cadastro de produto">  
 
@@ -202,7 +202,7 @@ Na Figura 4 vemos a tela contendo o botão para cadastrar um novo produto, uma t
 
 <hr></hr>
 
-Na Figura 5 temos a tela contendo o formulário para o usuário logar e autenticar seu usuário no sistema
+Na Figura 5 tem-se a tela contendo o formulário para o usuário logar e autenticar seu usuário no sistema
 
 <a href="https://image.ibb.co/b2Pm28/Tela_Login_e_Market.jpg" target="_blank"><img src="https://image.ibb.co/b2Pm28/Tela_Login_e_Market.jpg" alt="Tela de autenticação de usuário">
 
@@ -631,7 +631,7 @@ X   - Tarefas a fazer
 
 ## 11. Implementações Futuras
 
-A seguir serão apresentadas as implementações futuras:
+A seguir são apresentadas as implementações futuras:
 
 * Desenvolver Módulo ERP
 * Desenvolver Módulo Fiscal
