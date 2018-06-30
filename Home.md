@@ -652,12 +652,7 @@ A seguir são apresentadas as implementações futuras:
 * Permitir compra com mais de um meio de pagamento
 * Permitir compra compartilhada
 
-## 12. Gerenciamento do Projeto
-
-Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
-[Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
-
-## 13. Sistemas Similares
+## 12. Sistemas Similares
 
 * [Delivery Treichel](https://delivery.atacadotreichel.com.br/)
 <p align="justify">É um Macro Mercado que fica situado em Pelotas, foi fundado em 1990 e hoje é um dos maiores comércios que estão em funcionamento na cidade. Inicialmente realizava suas vendas apenas no próprio estabelecimento e via tele-vendas, entrou para o comercio eletrônico recentemente e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>.</p>
@@ -667,6 +662,11 @@ Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.
 A empresa foi fundada em 1998, tendo atualmente 4 lojas físicas em Porto Alegre. Porém, o Magodrive iniciou suas atividades no comercio eletrônico apenas em setembro de 2016, sendo pioneiro no mercado gaúcho, lançando o primeiro supermercado online com serviços de delivery e drive thru e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>..
 
 <p align="justify">A diferença dos sistemas similares citados acima para o <b>eMarket</b> é que o intuito do projeto após a conclusão dos itens propostos e das implementações futuras é tornar-se uma solução completa para as empresas, possibilitando compartilhar os pedidos realizados com amigos e/ou parentes, possibilitar a venda de produtos com mais de uma forma de pagamento e integrar uma ERP completa totalmente <i>web</i> para que as empresas não precisem utilizar outra ferramenta para gerenciar seu negócio.</p> 
+
+## 13. Gerenciamento do Projeto
+
+Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
+[Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
 
 ## 14. Referências
 
