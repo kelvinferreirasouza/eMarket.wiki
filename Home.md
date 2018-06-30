@@ -506,7 +506,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o usuário logar e autenti
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">X</td>
+            <td align="center" name="julho">✔️</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
