@@ -75,6 +75,7 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos são nece
 * Desenvolver CRUD de Veículos
 * Desenvolver CRUD de Pedidos  
 * Desenvolver CRUD de Fornecedores  
+* Desenvolver os Filtros de Busca
 * Desenvolver integração com API de Pagamento  
 * Desenvolver o compartilhamento de pedidos com familiares
 * Desenvolver integração com API do Correios
@@ -565,6 +566,19 @@ Na Figura 5 tem-se a tela contendo o formulário para o usuário logar e autenti
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
+        <tr>
+            <td align="center">Desenvolver os filtros de busca</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">X</td>
+            <td align="center" name="outubro">X</td>
+            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr>  
         <tr>
             <td align="center">Desenvolver sistema de controle de permissões</td>
             <td align="center" name="marco">&nbsp;</td>
