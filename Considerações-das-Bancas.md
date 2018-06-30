@@ -24,3 +24,9 @@ Banca 2:
 - Alterar a "seta" que faz associação entre os atores no Diagrama de Caso de Uso.   
 Foi realizada a correção no diagrama.
 
+<b>Prof. Dartagnam</b>
+
+- Discutir a viabilidade do modulo de controle da frota de veículos.   
+Ficou decidido manter apenas o cadastro dos veículos para ter as informações da entrega mas não será realizado o controle de quilometragem dos veiculos.
+
+
