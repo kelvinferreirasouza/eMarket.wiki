@@ -475,19 +475,6 @@ Na Figura 5 tem-se a tela contendo o formulário para o usuário logar e autenti
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>  
         <tr>
-            <td align="center">Desenvolver Integração API Facebook</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio"><b>&nbsp;</b></td>
-            <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">**</td>
-            <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">&nbsp;</td>
-            <td align="center" name="outubro">&nbsp;</td>
-            <td align="center" name="novembro">&nbsp;</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr> 
-        <tr>
             <td align="center">Desenvolver CRUD de Veículos</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
@@ -539,6 +526,19 @@ Na Figura 5 tem-se a tela contendo o formulário para o usuário logar e autenti
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
+        <tr>
+            <td align="center">Desenvolver Integração API Facebook</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio"><b>&nbsp;</b></td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">X</td>
+            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="outubro">&nbsp;</td>
+            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr> 
         <tr>
             <td align="center">Desenvolver CRUD de Pedidos</td>
             <td align="center" name="marco">&nbsp;</td>
