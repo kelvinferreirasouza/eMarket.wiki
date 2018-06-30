@@ -354,6 +354,19 @@
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
         <tr>
+            <td align="center">Desenvolver os filtros de busca</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">X</td>
+            <td align="center" name="outubro">X</td>
+            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr>  
+        <tr>
             <td align="center">Desenvolver sistema de controle de permissões</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
