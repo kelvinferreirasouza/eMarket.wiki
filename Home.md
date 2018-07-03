@@ -655,12 +655,12 @@ A seguir são apresentadas as implementações futuras:
 ## 12. Sistemas Similares
 
 ### 12.1 Delivery Treichel
-<a href="https://delivery.atacadotreichel.com.br/" target="_blank"><img src="https://image.ibb.co/guYSey/Treichel.png" alt="Diagrama de Caso de Uso">
+<a href="https://delivery.atacadotreichel.com.br/" target="_blank"><img src="https://image.ibb.co/guYSey/Treichel.png" alt="Delivery Treichel">
 
 <p align="justify">É um Macro Mercado que fica situado em Pelotas, foi fundado em 1990 e hoje é um dos maiores comércios que estão em funcionamento na cidade. Inicialmente realizava suas vendas apenas no próprio estabelecimento e via tele-vendas, entrou para o comercio eletrônico recentemente e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>.</p>
 
 ### 12.2 Mago Drive
-<a href="https://www.magodrive.com.br/" target="_blank"><img src="https://image.ibb.co/d1Nney/mago.png" alt="Diagrama de Caso de Uso">
+<a href="https://www.magodrive.com.br/" target="_blank"><img src="https://image.ibb.co/d1Nney/mago.png" alt="Mago Drive">
 
 A empresa foi fundada em 1998, tendo atualmente 4 lojas físicas em Porto Alegre. Porém, o Magodrive iniciou suas atividades no comercio eletrônico apenas em setembro de 2016, sendo pioneiro no mercado gaúcho, lançando o primeiro supermercado online com serviços de delivery e drive thru e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>..
 
