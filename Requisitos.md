@@ -1,18 +1,4 @@
-## Tecnologias Utilizadas
-
-* PHP
-* HTML5
-* CSS3
-* Bootstrap
-* JavaScript
-* jQuery
-* Ajax
-* MySQL
-* Laravel
-
-***
-
-### Requisitos Funcionais
+## Requisitos Funcionais
 
 * **[RF 001] Módulo de Empresas**   
 Este módulo possuirá um CRUD para a realização do cadastro da matriz e de suas filiais, tais como, funções para editar, cadastrar e excluir.
