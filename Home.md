@@ -664,46 +664,7 @@ A empresa foi fundada em 1998, tendo atualmente 4 lojas físicas em Porto Alegre
 
 <p align="justify">A diferença dos sistemas similares citados acima para o <b>eMarket</b> é que o intuito do projeto após a conclusão dos itens propostos e das implementações futuras é tornar-se uma solução completa para as empresas, possibilitando compartilhar os pedidos realizados com amigos e/ou parentes, possibilitar a venda de produtos com mais de uma forma de pagamento e integrar uma ERP completa totalmente <i>web</i> para que as empresas não precisem utilizar outra ferramenta para gerenciar seu negócio.</p> 
 
-<table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
-    <tbody>
-        <tr>
-            <td align="center"><strong>Funcionalidade</strong></td>
-            <td align="center"><strong>Mago Drive</strong></td>
-            <td align="center"><strong>Treichel</strong></td>
-            <td align="center"><strong>eMarket</strong></td>
-        </tr>
-        <tr>
-            <td align="center">Vendas </td>
-            <td align="center" name="magodrive">✔️</td>
-            <td align="center" name="treichel">✔️</td>
-            <td align="center" name="emarket">✔️</td>
-        </tr>
-        <tr>
-            <td align="center">Login Social</td>
-            <td align="center" name="magodrive">✔️</td>
-            <td align="center" name="treichel">X</td>
-            <td align="center" name="emarket">✔️</td>
-        </tr>
-        <tr>
-            <td align="center">Design Responsivo</td>
-            <td align="center" name="magodrive">X</td>
-            <td align="center" name="treichel">✔️</td>
-            <td align="center" name="emarket">✔️</td>
-        </tr>
-        <tr>
-            <td align="center">Informações Nutricionais</td>
-            <td align="center" name="magodrive">X</td>
-            <td align="center" name="treichel">X</td>
-            <td align="center" name="emarket">✔️</td>
-        </tr>
-        <tr>
-            <td align="center">ERP Web</td>
-            <td align="center" name="magodrive">X</td>
-            <td align="center" name="treichel">X</td>
-            <td align="center" name="emarket">✔️</td>
-        </tr>
-    </tbody>
-</table>
+![Sistemas Similares](https://image.ibb.co/gfHQXJ/Captura_de_Tela_2018_07_02_a_s_21_26_00.png)
 
 ## 13. Gerenciamento do Projeto
 
