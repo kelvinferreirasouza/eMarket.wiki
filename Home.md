@@ -222,11 +222,11 @@ Na Figura 4 é visto a tela contendo o botão para cadastrar um novo produto, um
 
 <hr></hr>
 
-Na Figura 5 tem-se a tela contendo o formulário para o usuário logar e autenticar seu usuário no sistema
+Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
 
-<a href="https://image.ibb.co/b2Pm28/Tela_Login_e_Market.jpg" target="_blank"><img src="https://image.ibb.co/b2Pm28/Tela_Login_e_Market.jpg" alt="Tela de autenticação de usuário">
+<a href="https://image.ibb.co/mov7wd/Cadastro_de_Usuario.jpg" target="_blank"><img src="https://image.ibb.co/mov7wd/Cadastro_de_Usuario.jpg" alt="Tela de cadastro de usuário">
 
-**Figura 5 - Tela de autenticação de usuários**
+**Figura 5 - Tela de cadastro de usuários**
 
 ***
 
