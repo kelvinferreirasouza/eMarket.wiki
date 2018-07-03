@@ -43,12 +43,31 @@ Devido aos fatos que mostram o crescimento das compras <i>online</i>, os Superme
 
 ***
 
-## 4. Objetivos  
-### 4.1 Objetivo Geral
+## 4. Sistemas Similares
+
+### 4.1 Delivery Treichel
+<p align="justify">É um Macro Atacado que fica situado em Pelotas, foi fundado em 1990 e hoje é um dos maiores comércios que estão em funcionamento na cidade. Inicialmente realizava suas vendas apenas no próprio estabelecimento e via tele-vendas, entrou para o comercio eletrônico recentemente e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>.</p>
+
+<a href="https://delivery.atacadotreichel.com.br/" target="_blank"><img src="https://image.ibb.co/hwDcey/Treichel_Delivery.jpg" alt="Delivery Treichel">
+
+### 4.2 Mago Drive
+
+A empresa foi fundada em 1998, tendo atualmente 4 lojas físicas em Porto Alegre. Porém, o Magodrive iniciou suas atividades no comercio eletrônico apenas em setembro de 2016, sendo pioneiro no mercado gaúcho, lançando o primeiro supermercado online com serviços de delivery e drive thru e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>.
+
+<a href="https://www.magodrive.com.br/" target="_blank"><img src="https://image.ibb.co/mZZTmd/Magodrive1.jpg" alt="Mago Drive">
+
+<p align="justify">A diferença dos sistemas similares citados acima para o <b>eMarket</b> é que o intuito do projeto após a conclusão dos itens propostos e das implementações futuras é tornar-se uma solução completa para as empresas, possibilitando compartilhar os pedidos realizados com amigos e/ou parentes, possibilitar a venda de produtos com mais de uma forma de pagamento e integrar uma ERP completa totalmente <i>web</i> para que as empresas não precisem utilizar outra ferramenta para gerenciar seu negócio.</p> 
+
+<a href="https://image.ibb.co/euKB6d/tabelafuncionalidades.jpg" target="_blank"><img src="https://image.ibb.co/euKB6d/tabelafuncionalidades.jpg" alt="Sistemas Similares">
+
+***
+
+## 5. Objetivos  
+### 5.1 Objetivo Geral
 
 <p align="justify">Este projeto tem como objetivo geral atender a necessidade de estabelecimentos que precisam de um <i>e-commerce</i> para divulgar seu negócio e alavancar suas vendas, possibilitando aos clientes realizar seus pedidos no <i>site</i> e receber as compras em sua residência sem a necessidade de deslocamento.</p>
 
-### 4.2 Objetivos Específicos
+### 5.2 Objetivos Específicos
 Para chegar ao resultado esperado, os seguintes objetivos específicos são necessários:
 
 * Analisar sistemas com o mesmo objetivo
@@ -86,9 +105,9 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos são nece
 
 ***
 
-## 5. Levantamento de Requisitos
+## 6. Levantamento de Requisitos
 
-### 5.1 Requisitos Funcionais
+### 6.1 Requisitos Funcionais
 
 A seguir são apresentados os requisitos funcionais:
 
@@ -122,7 +141,7 @@ Este gerenciador será responsável por gerar relatórios que auxiliem na admini
 * **[RF 010] Gerenciador de Gráficos**  
 Este gerenciador ficará encarregado de coletar informações do banco e realizar projeções em formato de gráficos.  
 
-### 5.2 Requisitos Não Funcionais
+### 6.2 Requisitos Não Funcionais
 
 A seguir são apresentados os requisitos não funcionais:
 
@@ -137,7 +156,7 @@ Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _
 
 ***
 
-## 6. Diagrama de Casos de Uso
+## 7. Diagrama de Casos de Uso
 
 Na Figura 1 abaixo, é visto o diagrama de casos de uso, onde pode-se identificar quatro atores:
   
@@ -152,7 +171,7 @@ Na Figura 1 abaixo, é visto o diagrama de casos de uso, onde pode-se identifica
 
 ***
 
-## 7. Diagrama ER
+## 8. Diagrama ER
 
 A seguir tem-se o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. Logo abaixo tem-se uma lista das principais tabelas com um resumo de seu funcionamento:
 
@@ -169,7 +188,7 @@ A seguir tem-se o diagrama Entidade Relacionamento (ER), do banco de dados. Ele 
 
 ***
 
-## 8. Tecnologias Utilizadas
+## 9. Tecnologias Utilizadas
 
 A seguir são apresentadas as tecnologias utilizadas:
 
@@ -185,7 +204,7 @@ A seguir são apresentadas as tecnologias utilizadas:
 
 ***
 
-## 9. Prototipação de Telas
+## 10. Prototipação de Telas
 
 <p align="justify">Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 3. Conforme à Figura 3, tem-se o cadastro de produtos onde são colocadas as principais informações sobre cada produto.</p>
 
@@ -211,7 +230,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o usuário logar e autenti
 
 ***
 
-## 10. Cronograma  
+## 11. Cronograma  
 
 <table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
     <tbody>
@@ -643,7 +662,7 @@ X   - Tarefas a fazer
 
 ***
 
-## 11. Implementações Futuras
+## 12. Implementações Futuras
 
 A seguir são apresentadas as implementações futuras:
 
@@ -651,23 +670,6 @@ A seguir são apresentadas as implementações futuras:
 * Desenvolver Módulo Fiscal
 * Permitir compra com mais de um meio de pagamento
 * Permitir compra compartilhada
-
-## 12. Sistemas Similares
-
-### 12.1 Delivery Treichel
-<p align="justify">É um Macro Atacado que fica situado em Pelotas, foi fundado em 1990 e hoje é um dos maiores comércios que estão em funcionamento na cidade. Inicialmente realizava suas vendas apenas no próprio estabelecimento e via tele-vendas, entrou para o comercio eletrônico recentemente e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>.</p>
-
-<a href="https://delivery.atacadotreichel.com.br/" target="_blank"><img src="https://image.ibb.co/hwDcey/Treichel_Delivery.jpg" alt="Delivery Treichel">
-
-### 12.2 Mago Drive
-
-A empresa foi fundada em 1998, tendo atualmente 4 lojas físicas em Porto Alegre. Porém, o Magodrive iniciou suas atividades no comercio eletrônico apenas em setembro de 2016, sendo pioneiro no mercado gaúcho, lançando o primeiro supermercado online com serviços de delivery e drive thru e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>.
-
-<a href="https://www.magodrive.com.br/" target="_blank"><img src="https://image.ibb.co/mZZTmd/Magodrive1.jpg" alt="Mago Drive">
-
-<p align="justify">A diferença dos sistemas similares citados acima para o <b>eMarket</b> é que o intuito do projeto após a conclusão dos itens propostos e das implementações futuras é tornar-se uma solução completa para as empresas, possibilitando compartilhar os pedidos realizados com amigos e/ou parentes, possibilitar a venda de produtos com mais de uma forma de pagamento e integrar uma ERP completa totalmente <i>web</i> para que as empresas não precisem utilizar outra ferramenta para gerenciar seu negócio.</p> 
-
-<a href="https://image.ibb.co/euKB6d/tabelafuncionalidades.jpg" target="_blank"><img src="https://image.ibb.co/euKB6d/tabelafuncionalidades.jpg" alt="Sistemas Similares">
 
 ## 13. Gerenciamento do Projeto
 
