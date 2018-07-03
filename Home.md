@@ -655,7 +655,7 @@ A seguir são apresentadas as implementações futuras:
 ## 12. Sistemas Similares
 
 ### 12.1 Delivery Treichel
-<a href="https://delivery.atacadotreichel.com.br/" target="_blank"><img src="https://image.ibb.co/guYSey/Treichel.png" alt="Delivery Treichel">
+<a href="https://delivery.atacadotreichel.com.br/" target="_blank"><img src="https://image.ibb.co/hwDcey/Treichel_Delivery.jpg" alt="Delivery Treichel">
 
 <p align="justify">É um Macro Mercado que fica situado em Pelotas, foi fundado em 1990 e hoje é um dos maiores comércios que estão em funcionamento na cidade. Inicialmente realizava suas vendas apenas no próprio estabelecimento e via tele-vendas, entrou para o comercio eletrônico recentemente e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>.</p>
 
