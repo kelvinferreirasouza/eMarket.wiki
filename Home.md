@@ -664,7 +664,7 @@ A empresa foi fundada em 1998, tendo atualmente 4 lojas físicas em Porto Alegre
 
 <p align="justify">A diferença dos sistemas similares citados acima para o <b>eMarket</b> é que o intuito do projeto após a conclusão dos itens propostos e das implementações futuras é tornar-se uma solução completa para as empresas, possibilitando compartilhar os pedidos realizados com amigos e/ou parentes, possibilitar a venda de produtos com mais de uma forma de pagamento e integrar uma ERP completa totalmente <i>web</i> para que as empresas não precisem utilizar outra ferramenta para gerenciar seu negócio.</p> 
 
-![Sistemas Similares](https://image.ibb.co/gfHQXJ/Captura_de_Tela_2018_07_02_a_s_21_26_00.png)
+<a href="https://image.ibb.co/gfHQXJ/Captura_de_Tela_2018_07_02_a_s_21_26_00.png" target="_blank"><img src="https://image.ibb.co/gfHQXJ/Captura_de_Tela_2018_07_02_a_s_21_26_00.png" alt="Diagrama de Caso de Uso">
 
 ## 13. Gerenciamento do Projeto
 
