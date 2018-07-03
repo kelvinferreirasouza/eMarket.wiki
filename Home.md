@@ -671,10 +671,14 @@ A seguir são apresentadas as implementações futuras:
 * Permitir compra com mais de um meio de pagamento
 * Permitir compra compartilhada
 
+***
+
 ## 13. Gerenciamento do Projeto
 
 Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
 [Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
+
+***
 
 ## 14. Referências
 
