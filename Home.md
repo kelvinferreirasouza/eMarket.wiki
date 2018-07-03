@@ -654,14 +654,56 @@ A seguir são apresentadas as implementações futuras:
 
 ## 12. Sistemas Similares
 
-* [Delivery Treichel](https://delivery.atacadotreichel.com.br/)
+### 12.1 Delivery Treichel
+![Treichel](https://image.ibb.co/guYSey/Treichel.png)
 <p align="justify">É um Macro Mercado que fica situado em Pelotas, foi fundado em 1990 e hoje é um dos maiores comércios que estão em funcionamento na cidade. Inicialmente realizava suas vendas apenas no próprio estabelecimento e via tele-vendas, entrou para o comercio eletrônico recentemente e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>.</p>
 
-* [Mago Drive](https://www.magodrive.com.br/) 
-
+### 12.2 Mago Drive
+![Mago Drive](https://image.ibb.co/ia5OKy/Magodrive.png)
 A empresa foi fundada em 1998, tendo atualmente 4 lojas físicas em Porto Alegre. Porém, o Magodrive iniciou suas atividades no comercio eletrônico apenas em setembro de 2016, sendo pioneiro no mercado gaúcho, lançando o primeiro supermercado online com serviços de delivery e drive thru e possibilita aos seus clientes visualizar e realizar seus pedidos <i>online</i>..
 
 <p align="justify">A diferença dos sistemas similares citados acima para o <b>eMarket</b> é que o intuito do projeto após a conclusão dos itens propostos e das implementações futuras é tornar-se uma solução completa para as empresas, possibilitando compartilhar os pedidos realizados com amigos e/ou parentes, possibilitar a venda de produtos com mais de uma forma de pagamento e integrar uma ERP completa totalmente <i>web</i> para que as empresas não precisem utilizar outra ferramenta para gerenciar seu negócio.</p> 
+
+<table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
+    <tbody>
+        <tr>
+            <td align="center"><strong>Funcionalidade</strong></td>
+            <td align="center"><strong>Mago Drive</strong></td>
+            <td align="center"><strong>Treichel</strong></td>
+            <td align="center"><strong>eMarket</strong></td>
+        </tr>
+        <tr>
+            <td align="center">Vendas </td>
+            <td align="center" name="magodrive">✔️</td>
+            <td align="center" name="treichel">✔️</td>
+            <td align="center" name="emarket">✔️</td>
+        </tr>
+        <tr>
+            <td align="center">Login Social</td>
+            <td align="center" name="magodrive">✔️</td>
+            <td align="center" name="treichel">X</td>
+            <td align="center" name="emarket">✔️</td>
+        </tr>
+        <tr>
+            <td align="center">Design Responsivo</td>
+            <td align="center" name="magodrive">X</td>
+            <td align="center" name="treichel">✔️</td>
+            <td align="center" name="emarket">✔️</td>
+        </tr>
+        <tr>
+            <td align="center">Informações Nutricionais</td>
+            <td align="center" name="magodrive">X</td>
+            <td align="center" name="treichel">X</td>
+            <td align="center" name="emarket">✔️</td>
+        </tr>
+        <tr>
+            <td align="center">ERP Web</td>
+            <td align="center" name="magodrive">X</td>
+            <td align="center" name="treichel">X</td>
+            <td align="center" name="emarket">✔️</td>
+        </tr>
+    </tbody>
+</table>
 
 ## 13. Gerenciamento do Projeto
 
