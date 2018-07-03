@@ -85,20 +85,13 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos são nece
 * Desenvolver a área do cliente
 * Desenvolver CRUD de Setores
 * Desenvolver CRUD de Categorias 
-* Desenvolver CRUD de Sub-Categorias 
 * Desenvolver CRUD de Produtos
 * Desenvolver CRUD de Cargos
-* Desenvolver CRUD de Formas de Pagamento 
-* Desenvolver CRUD de Marcas
-* Desenvolver CRUD de Unidades
-* Desenvolver CRUD de Veículos
-* Desenvolver CRUD de Pedidos  
-* Desenvolver CRUD de Fornecedores  
-* Desenvolver os Filtros de Busca
-* Desenvolver integração com API de Pagamento  
-* Desenvolver o compartilhamento de pedidos com familiares
+* Desenvolver CRUD de Formas de Pagamento
+* Desenvolver integração com API de Pagamento
+* Desenvolver CRUD de Pedidos
 * Desenvolver integração com API do Correios
-* Desenvolver integração com API do Facebook 
+* Desenvolver CRUD de Frota de Veículos
 * Desenvolver sistema de controle de permissões
 * Desenvolver sistema de geração de relatórios e gráficos
 * Escrever o Artigo
