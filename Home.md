@@ -78,7 +78,7 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos são nece
 * Estudar o _Framework_ Bootstrap
 * Estudar as APIs de Pagamento
 * Estudar a API do Facebook
-* Estudar a API do Correios
+* Estudar a API de CEP
 * Desenvolver Rotas e Migrations no Laravel
 * Desenvolver o _hotsite_
 * Desenvolver a área administrativa
@@ -90,7 +90,7 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos são nece
 * Desenvolver CRUD de Formas de Pagamento
 * Desenvolver integração com API de Pagamento
 * Desenvolver CRUD de Pedidos
-* Desenvolver integração com API do Correios
+* Desenvolver integração com API do CEP
 * Desenvolver CRUD de Frota de Veículos
 * Desenvolver sistema de controle de permissões
 * Desenvolver sistema de geração de relatórios e gráficos
@@ -371,7 +371,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="dezembro">&nbsp;</td>
         </tr> 
         <tr>
-            <td align="center">Estudar a API do Correios</td>
+            <td align="center">Estudar a API do CEP</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">✔️</td>
@@ -572,7 +572,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">X</td>
+            <td align="center" name="agosto">**</td>
             <td align="center" name="setembro">X</td>
             <td align="center" name="outubro">X</td>
             <td align="center" name="novembro">&nbsp;</td>
@@ -605,14 +605,14 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>                             
         <tr>
-            <td align="center">Desenvolver integração com API do Correios</td>
+            <td align="center">Desenvolver integração com API de CEP</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">X</td>
+            <td align="center" name="setembro">✔️</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
