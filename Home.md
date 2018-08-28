@@ -15,11 +15,11 @@
 
 ## 1. Introdução  
 
-<p align="justify">Atualmente as compras <i>online</i> estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida dos brasileiros. Para acompanhar este crescimento, a indústria de varejo, necessita de sistemas <i>online</i> cada vez mais completos e organizados que ofereçam uma experiência com maior conforto e simplicidade aos seus clientes.     
+<p align="justify">Atualmente as compras <i>online</i> estão crescendo exponencialmente após a popularização da internet e está cada vez mais presente na vida dos brasileiros. Para acompanhar este crescimento, a indústria de varejo, necessita de sistemas <i>online</i> cada vez mais completos e organizados que ofereçam uma experiência com maior conforto e simplicidade aos seus clientes.</p>     
 
-A cada dia que passa, mais pessoas procuram por soluções tecnológicas que possam agilizar as tarefas do seu dia-a-dia, tanto o público jovem quanto o público com idade mais avançada, principalmente aqueles que possuem problemas de locomoção e que dependem da ajuda de familiares para navegar na <i>internet</i> e realizar compras. 
+<p align="justify">A cada dia que passa, mais pessoas procuram por soluções tecnológicas que possam agilizar as tarefas do seu dia-a-dia, tanto o público jovem quanto o público com idade mais avançada, principalmente aqueles que possuem problemas de locomoção e que dependem da ajuda de familiares para navegar na <i>internet</i> e realizar compras.</p> 
 
-Levando estes fatos em consideração, o objetivo deste projeto é atender a necessidade de estabelecimentos que precisam de um <i>e-commerce</i> para que possam usufruir de mais um meio exponencial de vendas, além de, divulgar seu negócio e alavancar seu faturamento, possibilitando aos clientes realizar seus pedidos no <i>site</i> e receber as compras em sua residência sem a necessidade de deslocamento.</p>  
+<p align="justify">Levando estes fatos em consideração, o objetivo deste projeto é atender a necessidade de estabelecimentos que precisam de um <i>e-commerce</i> para que possam usufruir de mais um meio exponencial de vendas, além de, divulgar seu negócio e alavancar seu faturamento, possibilitando aos clientes realizar seus pedidos no <i>site</i> e receber as compras em sua residência sem a necessidade de deslocamento.</p>  
 
 ***
 
