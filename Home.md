@@ -31,15 +31,15 @@
 
 ## 3. Referencial Teórico
 
-O <i>e-commerce</i> no Brasil obteve um faturamento de R$ 21 bilhões só no primeiro semestre de 2017. Isso mostra que os consumidores estão optando por mais autonomia e comodidade para comprar [Sebrae 2017].
+<p align="justify">O <i>e-commerce</i> no Brasil obteve um faturamento de R$ 21 bilhões só no primeiro semestre de 2017. Isso mostra que os consumidores estão optando por mais autonomia e comodidade para comprar [Sebrae 2017].</p>
 
-<p align="justify">Segundo a Associação Brasileira de Comércio Eletrônico (ABComm), o <i>e-commerce</i> brasileiro partiu de um faturamento de R$ 18,5 bilhões em 2011 para mais de R$ 60 bilhões em 2017, ano em que alcançou 12% de crescimento [Exame 2018].
+<p align="justify">Segundo a Associação Brasileira de Comércio Eletrônico (ABComm), o <i>e-commerce</i> brasileiro partiu de um faturamento de R$ 18,5 bilhões em 2011 para mais de R$ 60 bilhões em 2017, ano em que alcançou 12% de crescimento [Exame 2018].</p>
 
-O desenvolvimento dos <i>e-commerces</i> levou a uma ampliação da concorrência entre as lojas virtuais, de forma a melhorar a profissionalização dos serviços e, consequentemente, aumentar as experiências positivas dos usuários que realizam suas compras. De acordo com uma pesquisa realizada pela Ebit, os <i>e-commerces</i> chegaram a registrar 15,3% de crescimento em seu faturamento no período de um ano [Portal Terra 2018]. 
+<p align="justify">O desenvolvimento dos <i>e-commerces</i> levou a uma ampliação da concorrência entre as lojas virtuais, de forma a melhorar a profissionalização dos serviços e, consequentemente, aumentar as experiências positivas dos usuários que realizam suas compras. De acordo com uma pesquisa realizada pela Ebit, os <i>e-commerces</i> chegaram a registrar 15,3% de crescimento em seu faturamento no período de um ano [Portal Terra 2018].</p>
 
-O mercado de <i>e-commerce</i> continua ganhando destaque na economia brasileira e deve crescer 12%, movimentando R$ 53,5 bilhões em 2018. As projeções são do relatório Webshoppers 37, divulgado pela Ebit. Mais de 60 milhões de consumidores farão compras <i>online</i> este ano, impulsionando o setor. [Revista E-commerce Brasil 2018].
+<p align="justify">O mercado de <i>e-commerce</i> continua ganhando destaque na economia brasileira e deve crescer 12%, movimentando R$ 53,5 bilhões em 2018. As projeções são do relatório Webshoppers 37, divulgado pela Ebit. Mais de 60 milhões de consumidores farão compras <i>online</i> este ano, impulsionando o setor. [Revista E-commerce Brasil 2018].</p>
 
-Devido aos fatos que mostram o crescimento das compras <i>online</i>, os Supermercados, foco deste trabalho, precisam não somente acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir sua área de atuação, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão.</p>
+<p align="justify">Devido aos fatos que mostram o crescimento das compras <i>online</i>, os Supermercados, foco deste trabalho, precisam não somente acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir sua área de atuação, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão.</p>
 
 ***
 
