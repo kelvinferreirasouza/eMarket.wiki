@@ -80,7 +80,8 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos são nece
 * Estudar a API do Facebook
 * Estudar a API de CEP
 * Desenvolver Rotas e Migrations no Laravel
-* Desenvolver o _hotsite_
+* Desenvolver o _layout do hotsite_
+* Desenvolver o carrinho de compras
 * Desenvolver a área administrativa
 * Desenvolver a área do cliente
 * Desenvolver CRUD de Setores
@@ -514,7 +515,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
         <tr>
-            <td align="center">Desenvolver o Hotsite</td>
+            <td align="center">Desenvolver o Layout Hotsite</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
@@ -539,6 +540,19 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
+        <tr>
+            <td align="center">Desenvolver Carrinho Compras</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio"><b>&nbsp;</b></td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">✔️</td>
+            <td align="center" name="setembro">✔️</td>
+            <td align="center" name="outubro">&nbsp;</td>
+            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr> 
         <tr>
             <td align="center">Desenvolver Integração API Facebook</td>
             <td align="center" name="marco">&nbsp;</td>
