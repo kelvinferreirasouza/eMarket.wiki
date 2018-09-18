@@ -65,7 +65,7 @@ A empresa foi fundada em 1998, tendo atualmente 4 lojas físicas em Porto Alegre
 ## 5. Objetivos  
 ### 5.1 Objetivo Geral
 
-<p align="justify">Este projeto tem como objetivo geral atender a necessidade de estabelecimentos que precisam de um <i>e-commerce</i> para divulgar seu negócio e alavancar suas vendas, possibilitando aos clientes realizar seus pedidos no <i>site</i> e receber as compras em sua residência sem a necessidade de deslocamento.</p>
+<p align="justify">Este projeto tem como objetivo geral atender a necessidade de estabelecimentos que precisam de um <i>e-commerce</i> para divulgar seu negócio e oferecer mais um canal de compras aos seus clientes, possibilitando realizar os pedidos no <i>site</i> e receber as compras em sua residência sem a necessidade de deslocamento.</p>
 
 ### 5.2 Objetivos Específicos
 Para chegar ao resultado esperado, os seguintes objetivos específicos são necessários:
