@@ -202,7 +202,7 @@ A seguir são apresentadas as tecnologias utilizadas:
 
 <p align="justify">Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 3. Conforme à Figura 3, tem-se o cadastro de produtos onde são colocadas as principais informações sobre cada produto.</p>
 
-<a href="https://image.ibb.co/j8BoFT/Tela_de_cadastro_de_produtos.png" target="_blank"><img src="https://image.ibb.co/j8BoFT/Tela_de_cadastro_de_produtos.png" alt="Tela de cadastro de produto">  
+<a href="https://image.ibb.co/jSMUK9/Captura_de_Tela_2018_09_22_a_s_08_28_39.png" target="_blank"><img src="https://image.ibb.co/jSMUK9/Captura_de_Tela_2018_09_22_a_s_08_28_39.png" alt="Tela de cadastro de produto">  
 
 **Figura 3 - Tela de cadastro de produto**
 
@@ -210,7 +210,7 @@ A seguir são apresentadas as tecnologias utilizadas:
 
 Na Figura 4 é visto a tela contendo o botão para cadastrar um novo produto, uma tabela com a listagem dos produtos cadastrados e os ícones que abrem as modais com as funções de editar, visualizar ou excluir um registro.
 
-<a href="https://image.ibb.co/dEDrkT/Listagem_de_Produtos.png" target="_blank"><img src="https://image.ibb.co/dEDrkT/Listagem_de_Produtos.png" alt="Tela com a listagem de produtos"> 
+<a href="https://image.ibb.co/cJsasU/Captura_de_Tela_2018_09_22_a_s_08_23_24.png" target="_blank"><img src="https://image.ibb.co/cJsasU/Captura_de_Tela_2018_09_22_a_s_08_23_24.png" alt="Tela com a listagem de produtos"> 
 
 **Figura 4 - Tela de listagem dos produtos**
 
