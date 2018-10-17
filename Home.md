@@ -680,14 +680,21 @@ A seguir são apresentadas as implementações futuras:
 
 ***
 
-## 13. Gerenciamento do Projeto
+## 13. Artigo
+
+Abaixo encontra-se o link para o artigo referente ao projeto  
+https://www.overleaf.com/read/rkyjcdgnsyrd
+
+***
+
+## 14. Gerenciamento do Projeto
 
 Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
 [Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
 
 ***
 
-## 14. Referências
+## 15. Referências
 
 Sebrae (2017). Disponível em: < http://blog.sebrae-sc.com.br/crescimento-do-e-commerce-no-brasil-por-que-obter-um-negocio-online/ > Acesso em: 10/04/2018.
 
