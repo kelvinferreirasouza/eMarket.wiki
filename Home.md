@@ -561,7 +561,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">✔️</td>
-            <td align="center" name="setembro">X</td>
+            <td align="center" name="setembro">✔️</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
@@ -574,9 +574,9 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">**</td>
-            <td align="center" name="outubro">X</td>
-            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="setembro">✔️</td>
+            <td align="center" name="outubro">**</td>
+            <td align="center" name="novembro">X</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
         <tr>
@@ -587,7 +587,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">**</td>
+            <td align="center" name="setembro">✔️</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
@@ -653,7 +653,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
-            <td align="center" name="outubro">X</td>
+            <td align="center" name="outubro">**</td>
             <td align="center" name="novembro">X</td>
             <td align="center" name="dezembro">X</td>
         </tr> 
