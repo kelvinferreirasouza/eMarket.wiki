@@ -18,20 +18,25 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos serão ne
 * Estudar o _Framework_ Bootstrap
 * Estudar as APIs de Pagamento
 * Estudar a API do Facebook
-* Estudar a API do Correios
+* Estudar a API de CEP
 * Desenvolver Rotas e Migrations no Laravel
-* Desenvolver o _hotsite_
+* Desenvolver o _layout do hotsite_
+* Desenvolver o carrinho de compras
 * Desenvolver a área administrativa
 * Desenvolver a área do cliente
 * Desenvolver CRUD de Setores
-* Desenvolver CRUD de Categorias 
+* Desenvolver CRUD de Categorias  
 * Desenvolver CRUD de Produtos
+* Desenvolver CRUD de Unidades
+* Desenvolver CRUD de Fornecedores
 * Desenvolver CRUD de Cargos
 * Desenvolver CRUD de Formas de Pagamento
-* Desenvolver integração com API de Pagamento
+* Desenvolver integração com API de Pagamento  
 * Desenvolver CRUD de Pedidos
-* Desenvolver integração com API do Correios
-* Desenvolver CRUD de Frota de Veículos
+* Desenvolver CRUD de Frete
+* Desenvolver integração com API do CEP
+* Desenvolver os filtros de busca
+* Desenvolver CRUD de Veículos
 * Desenvolver sistema de controle de permissões
 * Desenvolver sistema de geração de relatórios e gráficos
 * Escrever o Artigo
