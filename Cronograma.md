@@ -1,4 +1,4 @@
-## 7. Cronograma  
+## Cronograma  
 
 <table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
     <tbody>
@@ -349,7 +349,7 @@
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">✔️</td>
-            <td align="center" name="outubro">**</td>
+            <td align="center" name="outubro">✔️</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
