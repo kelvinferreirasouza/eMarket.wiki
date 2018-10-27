@@ -29,4 +29,10 @@ _Foi realizada a correção no diagrama._
 - Discutir a viabilidade do modulo de controle da frota de veículos.  
 _Ficou decidido manter apenas o cadastro dos veículos para ter as informações da entrega mas não será realizado o controle de quilometragem dos veiculos._
 
+----------------------------
+
+Banca 4:
+
+Não foram realizadas observações, apenas dar continuidade ao projeto.
+
 
