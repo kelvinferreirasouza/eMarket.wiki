@@ -672,6 +672,7 @@ A seguir são apresentadas as implementações futuras:
 * Desenvolver Módulo Fiscal
 * Permitir compra com mais de um meio de pagamento
 * Permitir compra compartilhada
+* Permitir compra com valor parcelado
 
 ***
 
