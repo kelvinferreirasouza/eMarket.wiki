@@ -185,19 +185,6 @@
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
         <tr>
-            <td align="center">Desenvolver CRUD de Sub-Categorias</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio"><b>&nbsp;</b></td>
-            <td align="center" name="junho">✔️</td>
-            <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">&nbsp;</td>
-            <td align="center" name="outubro">&nbsp;</td>
-            <td align="center" name="novembro">&nbsp;</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr> 
-        <tr>
             <td align="center">Desenvolver CRUD de Cargos</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
@@ -222,20 +209,7 @@
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
-        </tr>  
-        <tr>
-            <td align="center">Desenvolver CRUD de Marcas</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">✔️</td>
-            <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">&nbsp;</td>
-            <td align="center" name="outubro">&nbsp;</td>
-            <td align="center" name="novembro">&nbsp;</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr>  
+        </tr> 
         <tr>
             <td align="center">Desenvolver CRUD de Unidades</td>
             <td align="center" name="marco">&nbsp;</td>
@@ -393,6 +367,19 @@
             <td align="center" name="dezembro">&nbsp;</td>
         </tr> 
         <tr>
+            <td align="center">Desenvolver o CRUD de Frete</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="outubro">&nbsp;</td>
+            <td align="center" name="novembro">X</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr> 
+        <tr>
             <td align="center">Desenvolver sistema de controle de permissões</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
@@ -404,7 +391,7 @@
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">X</td>
             <td align="center" name="dezembro">&nbsp;</td>
-        </tr>                 
+        </tr>      
         <tr>
             <td align="center">Desenvolver o sistema de geração de relatórios e gráficos</td>
             <td align="center" name="marco">&nbsp;</td>
