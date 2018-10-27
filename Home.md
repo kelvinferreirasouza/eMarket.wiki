@@ -550,19 +550,6 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
         <tr>
-            <td align="center">Desenvolver CRUD de Pedidos</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">✔️</td>
-            <td align="center" name="outubro">&nbsp;</td>
-            <td align="center" name="novembro">&nbsp;</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr> 
-        <tr>
             <td align="center">Desenvolver integração com API de CEP</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
@@ -575,7 +562,33 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
-<tr>
+        <tr>
+            <td align="center">Desenvolver CRUD de Pedidos</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">✔️</td>
+            <td align="center" name="outubro">**</td>
+            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr>
+        <tr>
+            <td align="center">Escrever o Artigo</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="outubro">✔️</td>
+            <td align="center" name="novembro">X</td>
+            <td align="center" name="dezembro">X</td>
+        </tr>
+        <tr>
             <td align="center">Desenvolver Integração API Facebook</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
@@ -589,7 +602,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="dezembro">&nbsp;</td>
         </tr> 
         <tr>
-            <td align="center">Desenvolver o CRUD de Frete</td>
+            <td align="center">Desenvolver o CRUD de Vendas</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
@@ -626,9 +639,9 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">X</td>
             <td align="center" name="dezembro">&nbsp;</td>
-        </tr>
-        <tr>
-            <td align="center">Escrever o Artigo</td>
+        </tr> 
+<tr>
+            <td align="center">Desenvolver o sistema de logs</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
@@ -636,10 +649,10 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
-            <td align="center" name="outubro">✔️</td>
+            <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">X</td>
-            <td align="center" name="dezembro">X</td>
-        </tr> 
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr>
     </tbody>
 </table>
 
