@@ -21,8 +21,11 @@ Neste módulo será realizado o processamento dos pedidos emitidos e a atualiza�
 - [ ] **[RF 007] Módulo de Vendas**  
 Neste módulo será realizado o processamento dos dados recebidos dos pedidos realizados e será responsável por alimentar os relatórios e gráficos.
 
-- [ ] **[RF 008] Gerenciador de Relatórios e Gráficos**  
-Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo, além de, realizar projeções em gráficos.
+- [ ] **[RF 008] Módulo de Permissões**  
+Neste módulo será responsável por controlar o acesso dos usuários as funcionalidades do sistema.
+
+- [ ] **[RF 009] Gerenciador de Relatórios e Gráficos**  
+Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo, além de, realizar projeções em gráficos.  
 
 ## Requisitos Não Funcionais
 
