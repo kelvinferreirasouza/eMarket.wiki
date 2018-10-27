@@ -146,7 +146,7 @@
             <td align="center" name="dezembro">&nbsp;</td>
         </tr> 
         <tr>
-            <td align="center">Estudar a API do Correios</td>
+            <td align="center">Estudar a API do CEP</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">✔️</td>
@@ -289,13 +289,13 @@
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
         <tr>
-            <td align="center">Desenvolver o Hotsite</td>
+            <td align="center">Desenvolver o Layout Hotsite</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">X</td>
+            <td align="center" name="agosto">✔️</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
@@ -308,51 +308,25 @@
             <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">X</td>
-            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="agosto">✔️</td>
+            <td align="center" name="setembro">✔️</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
         <tr>
-            <td align="center">Desenvolver Integração API Facebook</td>
+            <td align="center">Desenvolver Carrinho Compras</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio"><b>&nbsp;</b></td>
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">X</td>
-            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="agosto">✔️</td>
+            <td align="center" name="setembro">✔️</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr> 
-        <tr>
-            <td align="center">Desenvolver CRUD de Pedidos</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">X</td>
-            <td align="center" name="setembro">&nbsp;</td>
-            <td align="center" name="outubro">&nbsp;</td>
-            <td align="center" name="novembro">&nbsp;</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr>   
-        <tr>
-            <td align="center">Desenvolver integração com API de Pagamento</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">X</td>
-            <td align="center" name="setembro">X</td>
-            <td align="center" name="outubro">X</td>
-            <td align="center" name="novembro">&nbsp;</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr>
         <tr>
             <td align="center">Desenvolver os filtros de busca</td>
             <td align="center" name="marco">&nbsp;</td>
@@ -360,12 +334,64 @@
             <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">X</td>
-            <td align="center" name="outubro">X</td>
+            <td align="center" name="agosto">✔️</td>
+            <td align="center" name="setembro">✔️</td>
+            <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>  
+        <tr>
+            <td align="center">Desenvolver integração com API de Pagamento</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">✔️</td>
+            <td align="center" name="outubro">**</td>
+            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr>
+        <tr>
+            <td align="center">Desenvolver CRUD de Pedidos</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">✔️</td>
+            <td align="center" name="outubro">&nbsp;</td>
+            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr> 
+        <tr>
+            <td align="center">Desenvolver integração com API de CEP</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">✔️</td>
+            <td align="center" name="outubro">&nbsp;</td>
+            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr>
+<tr>
+            <td align="center">Desenvolver Integração API Facebook</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio"><b>&nbsp;</b></td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="outubro">**</td>
+            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr> 
         <tr>
             <td align="center">Desenvolver sistema de controle de permissões</td>
             <td align="center" name="marco">&nbsp;</td>
@@ -374,22 +400,22 @@
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">X</td>
-            <td align="center" name="outubro">X</td>
+            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">X</td>
             <td align="center" name="dezembro">&nbsp;</td>
-        </tr>                             
+        </tr>                 
         <tr>
-            <td align="center">Desenvolver integração com API do Correios</td>
+            <td align="center">Desenvolver o sistema de geração de relatórios e gráficos</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
             <td align="center" name="maio">&nbsp;</td>
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">X</td>
+            <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
-            <td align="center" name="novembro">&nbsp;</td>
+            <td align="center" name="novembro">X</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
         <tr>
@@ -400,24 +426,11 @@
             <td align="center" name="junho">&nbsp;</td>
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">X</td>
-            <td align="center" name="outubro">X</td>
+            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="outubro">✔️</td>
             <td align="center" name="novembro">X</td>
             <td align="center" name="dezembro">X</td>
-        </tr>                
-        <tr>
-            <td align="center">Desenvolver o sistema de geração de relatórios</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">X</td>
-            <td align="center" name="outubro">X</td>
-            <td align="center" name="novembro">&nbsp;</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr>
+        </tr> 
     </tbody>
 </table>
 
