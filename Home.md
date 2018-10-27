@@ -614,6 +614,19 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="dezembro">&nbsp;</td>
         </tr> 
         <tr>
+            <td align="center">Desenvolver o CRUD de Frete</td>
+            <td align="center" name="marco">&nbsp;</td>
+            <td align="center" name="abril">&nbsp;</td>
+            <td align="center" name="maio">&nbsp;</td>
+            <td align="center" name="junho">&nbsp;</td>
+            <td align="center" name="julho">&nbsp;</td>
+            <td align="center" name="agosto">&nbsp;</td>
+            <td align="center" name="setembro">&nbsp;</td>
+            <td align="center" name="outubro">&nbsp;</td>
+            <td align="center" name="novembro">X</td>
+            <td align="center" name="dezembro">&nbsp;</td>
+        </tr> 
+        <tr>
             <td align="center">Desenvolver sistema de controle de permissões</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
@@ -625,7 +638,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">X</td>
             <td align="center" name="dezembro">&nbsp;</td>
-        </tr>                 
+        </tr>      
         <tr>
             <td align="center">Desenvolver o sistema de geração de relatórios e gráficos</td>
             <td align="center" name="marco">&nbsp;</td>
