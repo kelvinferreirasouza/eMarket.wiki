@@ -171,7 +171,7 @@ A seguir tem-se o diagrama Entidade Relacionamento (ER), do banco de dados. Ele 
 * **Permissões:** contém as permissões de cada tipo de usuário.  
 * **Log:** é nesta tabela que ficarão salvas todas as movimentações feitas pelo usuário, por exemplo a alteração no cadastro de um produto.
 
-<a href="https://image.ibb.co/gJBRXU/Diagrama_ER_17_09_18.png" target="_blank"><img src="https://image.ibb.co/gJBRXU/Diagrama_ER_17_09_18.png" alt="Diagrama ER">
+<a href="https://image.ibb.co/ft4maq/Diagrama-ER-26-10.png" target="_blank"><img src="https://image.ibb.co/ft4maq/Diagrama-ER-26-10.png" alt="Diagrama ER">
 
 **Figura 2 - Diagrama ER**
 
@@ -219,7 +219,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
 
 ***
 
-## 11. Cronograma  
+## 11. Cronograma
 
 <table align="center" border="1" cellpadding="1" cellspacing="1" style="width:1000px">
     <tbody>
@@ -570,7 +570,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">✔️</td>
-            <td align="center" name="outubro">**</td>
+            <td align="center" name="outubro">✔️</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
