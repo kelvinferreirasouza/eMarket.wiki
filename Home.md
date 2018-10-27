@@ -673,6 +673,7 @@ A seguir são apresentadas as implementações futuras:
 * Permitir compra com mais de um meio de pagamento
 * Permitir compra compartilhada
 * Permitir compra com valor parcelado
+* Permitir a opção de entrega em outro endereço ao cadastrado
 
 ***
 
