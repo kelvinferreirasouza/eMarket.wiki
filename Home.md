@@ -85,14 +85,18 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos são nece
 * Desenvolver a área administrativa
 * Desenvolver a área do cliente
 * Desenvolver CRUD de Setores
-* Desenvolver CRUD de Categorias 
+* Desenvolver CRUD de Categorias  
 * Desenvolver CRUD de Produtos
+* Desenvolver CRUD de Unidades
+* Desenvolver CRUD de Fornecedores
 * Desenvolver CRUD de Cargos
 * Desenvolver CRUD de Formas de Pagamento
-* Desenvolver integração com API de Pagamento
+* Desenvolver integração com API de Pagamento  
 * Desenvolver CRUD de Pedidos
+* Desenvolver CRUD de Frete
 * Desenvolver integração com API do CEP
-* Desenvolver CRUD de Frota de Veículos
+* Desenvolver os filtros de busca
+* Desenvolver CRUD de Veículos
 * Desenvolver sistema de controle de permissões
 * Desenvolver sistema de geração de relatórios e gráficos
 * Escrever o Artigo
@@ -106,30 +110,27 @@ Para chegar ao resultado esperado, os seguintes objetivos específicos são nece
 A seguir são apresentados os requisitos funcionais:
 
 - [x] **[RF 001] Módulo de Pessoas**    
-A função deste modulo é gerenciar as pessoas do sistema, por intermedio do CRUD será possível a realização do cadastro de clientes, funcionários, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões. Este módulo também contribuirá para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.
+A função deste modulo é gerenciar as pessoas do sistema, por intermedio do CRUD será possível a realização do cadastro de clientes, funcionários, fornecedores, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões. Este módulo também contribuirá para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.
 
 - [x] **[RF 002] Módulo de Produtos**  
 O módulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc.. Além de possuir controle de estoque e acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
 
-- [x] **[RF 003] Módulo de Pedidos**  
-Neste módulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
-
-- [x] **[RF 004] Módulo de Pagamentos**  
-Este módulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
-
-- [ ] **[RF 005] Módulo de Vendas**   
-Este módulo vai realizar a validação dos dados de todos os módulos do pedido para poder liberar a venda e a entrega além de alimentar as tabelas de vendas. 
-
-- [x] **[RF 006] Módulo de Entregas**  
+- [x] **[RF 003] Módulo de Entregas**  
 O módulo de entrega terá um CRUD para o gerenciamento de veículos que são utilizados para a realização das entregas. 
 
-- [x] **[RF 007] Filtros de Busca**  
+- [x] **[RF 004] Filtros de Busca**  
 Este módulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, nome, categoria e setor.
 
-- [ ] **[RF 008] Gerenciador de Relatórios**  
+- [x] **[RF 005] Módulo de Pagamentos**  
+Este módulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
+
+- [ ] **[RF 006] Módulo de Pedidos**  
+Neste módulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
+
+- [ ] **[RF 007] Gerenciador de Relatórios**  
 Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo...
 
-- [ ] **[RF 009] Gerenciador de Gráficos**  
+- [ ] **[RF 008] Gerenciador de Gráficos**  
 Este gerenciador ficará encarregado de coletar informações do banco e realizar projeções em formato de gráficos.  
 
 ### 6.2 Requisitos Não Funcionais
@@ -406,19 +407,6 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
         <tr>
-            <td align="center">Desenvolver CRUD de Sub-Categorias</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio"><b>&nbsp;</b></td>
-            <td align="center" name="junho">✔️</td>
-            <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">&nbsp;</td>
-            <td align="center" name="outubro">&nbsp;</td>
-            <td align="center" name="novembro">&nbsp;</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr> 
-        <tr>
             <td align="center">Desenvolver CRUD de Cargos</td>
             <td align="center" name="marco">&nbsp;</td>
             <td align="center" name="abril">&nbsp;</td>
@@ -443,20 +431,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
-        </tr>  
-        <tr>
-            <td align="center">Desenvolver CRUD de Marcas</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">✔️</td>
-            <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">&nbsp;</td>
-            <td align="center" name="outubro">&nbsp;</td>
-            <td align="center" name="novembro">&nbsp;</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr>  
+        </tr> 
         <tr>
             <td align="center">Desenvolver CRUD de Unidades</td>
             <td align="center" name="marco">&nbsp;</td>
