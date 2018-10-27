@@ -1,30 +1,27 @@
 ## Requisitos Funcionais
 
 - [x] **[RF 001] Módulo de Pessoas**    
-A função deste modulo é gerenciar as pessoas do sistema, por intermedio do CRUD será possível a realização do cadastro de clientes, funcionários, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões. Este módulo também contribuirá para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.
+A função deste modulo é gerenciar as pessoas do sistema, por intermedio do CRUD será possível a realização do cadastro de clientes, funcionários, fornecedores, tipos de pessoas e cargos, além de, realizar alterações cadastrais e exclusões. Este módulo também contribuirá para o controle de acesso ao sistema com base no tipo de pessoa e no cargo cadastrado.
 
 - [x] **[RF 002] Módulo de Produtos**  
 O módulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc.. Além de possuir controle de estoque e acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
 
-- [x] **[RF 003] Módulo de Pedidos**  
-Neste módulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
-
-- [x] **[RF 004] Módulo de Pagamentos**  
-Este módulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
-
-- [ ] **[RF 005] Módulo de Vendas**   
-Este módulo vai realizar a validação dos dados de todos os módulos do pedido para poder liberar a venda e a entrega além de alimentar as tabelas de vendas. 
-
-- [x] **[RF 006] Módulo de Entregas**  
+- [x] **[RF 003] Módulo de Entregas**  
 O módulo de entrega terá um CRUD para o gerenciamento de veículos que são utilizados para a realização das entregas. 
 
-- [x] **[RF 007] Filtros de Busca**  
+- [x] **[RF 004] Filtros de Busca**  
 Este módulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, nome, categoria e setor.
 
-- [ ] **[RF 008] Gerenciador de Relatórios**  
+- [x] **[RF 005] Módulo de Pagamentos**  
+Este módulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
+
+- [ ] **[RF 006] Módulo de Pedidos**  
+Neste módulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
+
+- [ ] **[RF 007] Gerenciador de Relatórios**  
 Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo...
 
-- [ ] **[RF 009] Gerenciador de Gráficos**  
+- [ ] **[RF 008] Gerenciador de Gráficos**  
 Este gerenciador ficará encarregado de coletar informações do banco e realizar projeções em formato de gráficos.
 
 ## Requisitos Não Funcionais
