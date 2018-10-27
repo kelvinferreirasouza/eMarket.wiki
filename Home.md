@@ -127,10 +127,13 @@ Este módulo terá um CRUD com as opções de pagamento e será o responsável p
 - [ ] **[RF 006] Módulo de Pedidos**  
 Neste módulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
 
-- [ ] **[RF 007] Gerenciador de Relatórios**  
+- [ ] **[RF 007] Módulo de Vendas**  
+Neste módulo será realizado o processamento dos dados recebidos dos pedidos realizados e será responsável por alimentar os relatórios e gráficos.
+
+- [ ] **[RF 008] Gerenciador de Relatórios**  
 Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo...
 
-- [ ] **[RF 008] Gerenciador de Gráficos**  
+- [ ] **[RF 009] Gerenciador de Gráficos**  
 Este gerenciador ficará encarregado de coletar informações do banco e realizar projeções em formato de gráficos.  
 
 ### 6.2 Requisitos Não Funcionais
