@@ -121,10 +121,10 @@ O módulo de entrega terá um CRUD para o gerenciamento de veículos que são ut
 - [x] **[RF 004] Filtros de Busca**  
 Este módulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, nome, categoria e setor.
 
-- [x] **[RF 005] Módulo de Pagamentos**  
+- [X] **[RF 005] Módulo de Pagamentos**  
 Este módulo terá um CRUD com as opções de pagamento e será o responsável por realizar a conexão com a API e enviar os dados do pedido através de uma conexão segura.
 
-- [ ] **[RF 006] Módulo de Pedidos**  
+- [X] **[RF 006] Módulo de Pedidos**  
 Neste módulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
 
 - [ ] **[RF 007] Módulo de Vendas**  
@@ -574,7 +574,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="julho">&nbsp;</td>
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">✔️</td>
-            <td align="center" name="outubro">**</td>
+            <td align="center" name="outubro">✔️</td>
             <td align="center" name="novembro">&nbsp;</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
