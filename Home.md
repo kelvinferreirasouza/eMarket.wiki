@@ -588,7 +588,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">✔️</td>
-            <td align="center" name="novembro">**</td>
+            <td align="center" name="novembro">✔️</td>
             <td align="center" name="dezembro">X</td>
         </tr>
         <tr>
@@ -684,18 +684,11 @@ A seguir são apresentadas as implementações futuras:
 ## 13. Artigo
 
 Abaixo encontra-se o link para o artigo referente ao projeto  
-https://www.overleaf.com/read/rkyjcdgnsyrd
+https://www.overleaf.com/read/srjsmnxvnmhb
 
 ***
 
-## 14. Gerenciamento do Projeto
-
-Para o gerenciamento do projeto está sendo utilizado a ferramenta Trello.  
-[Link p/ Trello](https://trello.com/b/byBOlgMI/tcc-i)
-
-***
-
-## 15. Referências
+## 14. Referências
 
 Sebrae (2017). Disponível em: < http://blog.sebrae-sc.com.br/crescimento-do-e-commerce-no-brasil-por-que-obter-um-negocio-online/ > Acesso em: 10/04/2018.
 
