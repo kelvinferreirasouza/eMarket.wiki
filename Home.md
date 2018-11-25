@@ -175,7 +175,7 @@ A seguir tem-se o diagrama Entidade Relacionamento (ER), do banco de dados. Ele 
 * **Permissões:** contém as permissões de cada tipo de usuário.  
 * **Log:** é nesta tabela que ficarão salvas todas as movimentações feitas pelo usuário, por exemplo a alteração no cadastro de um produto.
 
-<a href="https://image.ibb.co/ft4maq/Diagrama-ER-26-10.png" target="_blank"><img src="https://image.ibb.co/ft4maq/Diagrama-ER-26-10.png" alt="Diagrama ER">
+<a href="https://i.ibb.co/ykKLJCY/Diagrama-ER.png" target="_blank"><img src="https://i.ibb.co/ykKLJCY/Diagrama-ER.png" alt="Diagrama ER">
 
 **Figura 2 - Diagrama ER**
 
