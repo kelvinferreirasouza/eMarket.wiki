@@ -143,8 +143,8 @@ A seguir são apresentados os requisitos não funcionais:
 - [x] **[RNF 001] O sistema deve ser _web_**  
 Por ser um sistema totalmente _web_ o usuário dependerá da conexão de internet para utilizar o mesmo
 - [x] **[RNF 002] O sistema deve rodar nas versões mais recentes dos principais navegadores**  
-Para poder atingir um público maior o sistema deve rodar nos principais navegadores em suas versões mais recentes
-- [x] **[RNF 003] O sistema deve ser responsivo
+Para poder atingir um público maior o sistema deve rodar nos principais navegadores em suas versões mais recentes  
+- [x] **[RNF 003] O sistema deve ser responsivo**   
 - [ ] **[RNF 004] O sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**  
 Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _logs_ de todas as transações realizadas no sistema para facilitar a realização de possíveis auditorias.   
 
@@ -629,7 +629,7 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="agosto">&nbsp;</td>
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
-            <td align="center" name="novembro">X</td>
+            <td align="center" name="novembro">**</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>      
         <tr>
