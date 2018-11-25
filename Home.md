@@ -166,7 +166,8 @@ Na Figura 1 abaixo, é visto o diagrama de casos de uso, onde pode-se identifica
 
 ## 8. Diagrama ER
 
-A seguir tem-se o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. Logo abaixo tem-se uma lista das principais tabelas com um resumo de seu funcionamento:
+A seguir tem-se o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por dezessete
+tabelas. Logo abaixo tem-se uma lista das principais tabelas com um resumo de seu funcionamento:
 
 * **Produtos:**   armazena todos os dados necessários para venda dos produtos.
 * **Pedidos:** armazenará todos os dados do cliente que realizou a compra, valor total do pedido, forma de pagamento, frete e o <i>status</i> da compra.   
