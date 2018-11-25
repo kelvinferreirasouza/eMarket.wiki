@@ -692,10 +692,47 @@ https://www.overleaf.com/read/srjsmnxvnmhb
 
 ## 14. Referências
 
-Sebrae (2017). Disponível em: < http://blog.sebrae-sc.com.br/crescimento-do-e-commerce-no-brasil-por-que-obter-um-negocio-online/ > Acesso em: 10/04/2018.
+Milani, A. (2007). MySQL - Guia do Programador. Novatec Editora Ltd, 1th edition.
 
-Exame (2018). Disponível em: < http://www.exame.abril.com.br >. Acesso em: 19/04/2018.
+Resig, J. (2008). jQuery in Action. Manning Publications, 1th edition.
 
-Portal Terra (2018). Disponível em: < https://www.terra.com.br > Acesso em 15/05/2018.
+Silva, M. S. (2015). Bootstrap 3.3.5. Novatec Editora Ltda, 1th edition.
 
-Revista E-commerce Brasil (2018). Disponível em: < https://www.ecommercebrasil.com.br > Acesso em 20/06/2018.
+Dall’oglio, P. (2018). PHP Programando com Orientação a Objetos. Novatec Editora
+Ltda, 4th edition.
+
+Bootstrap (2018). Disponível em: < http://www.getbootstrap.com/ > . Acesso em:
+02/03/2018.
+
+DomPDF (2018). Disponível em: < https://dompdf.github.io/ >. Acesso em: 25/11/2018.
+
+Ebit (2017). Webshoppers 37. Disponível em: < https://www.ebit.com.br/webshoppers >.
+Acesso em: 16/10/2018.
+
+Ebit (2018). Webshoppers 38. Disponível em: < https://www.ebit.com.br/webshoppers/ >.
+Acesso em: 17/10/2018.
+
+Exame (2018). Segundo dados, e-commerce cresce 12% em 2017 e tem projeção de 15%
+em 2018. Disponível em: < https://exame.abril.com.br/ >. Acesso em: 19/05/2018.
+
+Gabriel Zampieri (2018). Disponível em: < https://www.hostinger.com.br >. Acesso em:
+02/11/2018.
+
+JavaScript (2018). Disponível em: < https://www.javascript.com/ >. Acesso em: 03/11/2018.
+
+jQuery (2018). Disponível em: < https://jquery.com/ >. Acesso em: 01/11/2018.
+
+MySQL (2018). Disponível em: < https://www.mysql.com/ >. Acesso em: 03/04/2018.
+
+PagSeguro (2018). Disponível em: < https://pagseguro.uol.com.br/ >. Acesso em:
+18/10/2018.
+
+PHP (2018). Disponível em: < https://www.php.net/ >. Acesso em: 04/04/2018.
+
+Sebrae (2017). Crescimento do e-commerce no brasil: por que obter um negócio online.
+Disponível em: < http://blog.sebrae-sc.com.br/ >. Acesso em: 10/05/2018.
+
+Terra (2018). E-commerce de semijoias cresce em várias regiões do brasil. Disponível
+em: < https://www.terra.com.br/ >. Acesso em: 15/06/2018.
+
+ViaCEP (2018). Disponível em: < https://viacep.com.br/ >. Acesso em: 02/05/2018.
