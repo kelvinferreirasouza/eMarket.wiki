@@ -116,7 +116,7 @@ A função deste modulo é gerenciar as pessoas do sistema, por intermedio do CR
 O módulo de Produtos conterá todas as informações necessárias para que as mercadorias sejam comercializadas no <i>e-commerce</i>, tais como, código barras, descrição do produto, preço de custo, preço de venda, quantidade em estoque, marca, setor, etc.. Além de possuir controle de estoque e acesso as funções que possibilitem a realização do cadastro de novas mercadorias, realizar alterações diversas e exclusões.
 
 - [x] **[RF 003] Módulo de Entregas**  
-O módulo de entrega terá um CRUD para o gerenciamento de veículos que são utilizados para a realização das entregas. 
+O módulo de entrega é responsável pelo gerenciamento das entregas das vendas aprovadas.
 
 - [x] **[RF 004] Filtros de Busca**  
 Este módulo possibilitará ao cliente utilizar filtros na busca de produtos, tais como, nome, categoria e setor.
@@ -127,14 +127,14 @@ Este módulo terá um CRUD com as opções de pagamento e será o responsável p
 - [X] **[RF 006] Módulo de Pedidos**  
 Neste módulo será realizado o processamento dos pedidos emitidos e a atualização do status do mesmo, alem de, ser o responsável por enviar solicitações ao modulo de pagamento para saber a situação do pagamento e dar continuidade ou não ao envio do pedido.
 
-- [ ] **[RF 007] Módulo de Vendas**  
+- [X] **[RF 007] Módulo de Vendas**  
 Neste módulo será realizado o processamento dos dados recebidos dos pedidos realizados e será responsável por alimentar os relatórios e gráficos.
 
 - [ ] **[RF 008] Módulo de Permissões**  
 Neste módulo será responsável por controlar o acesso dos usuários as funcionalidades do sistema.
 
-- [ ] **[RF 009] Gerenciador de Relatórios e Gráficos**  
-Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de vendas, relatório de estoque, relatório de produtos mais vendidos, relatório de produtos com estoque mínimo, além de, realizar projeções em gráficos.  
+- [ ] **[RF 009] Gerenciador de Relatórios**  
+Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de pedidos e vendas com filtros de status e/ou período e relatório de produtos,
 
 ### 6.2 Requisitos Não Funcionais
 
@@ -142,8 +142,9 @@ A seguir são apresentados os requisitos não funcionais:
 
 - [x] **[RNF 001] O sistema deve ser _web_**  
 Por ser um sistema totalmente _web_ o usuário dependerá da conexão de internet para utilizar o mesmo
-- [x] **[RNF 003] O sistema deve rodar nas versões mais recentes dos principais navegadores**  
+- [x] **[RNF 002] O sistema deve rodar nas versões mais recentes dos principais navegadores**  
 Para poder atingir um público maior o sistema deve rodar nos principais navegadores em suas versões mais recentes
+- [x] **[RNF 003] O sistema deve ser responsivo
 - [ ] **[RNF 004] O sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**  
 Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _logs_ de todas as transações realizadas no sistema para facilitar a realização de possíveis auditorias.   
 
