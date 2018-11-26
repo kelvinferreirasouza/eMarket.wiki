@@ -686,7 +686,7 @@ A seguir são apresentadas as implementações futuras:
 ## 13. Artigo
 
 Abaixo encontra-se o link para o artigo referente ao projeto  
-https://www.overleaf.com/read/srjsmnxvnmhb
+https://pt.overleaf.com/read/qttrmdhcvrty
 
 ***
 
