@@ -177,7 +177,7 @@ tabelas. Logo abaixo tem-se uma lista das principais tabelas com um resumo de se
 * **Permissões:** contém as permissões de cada tipo de usuário.  
 * **Log:** é nesta tabela que ficarão salvas todas as movimentações feitas pelo usuário, por exemplo a alteração no cadastro de um produto.
 
-<a href="https://i.ibb.co/ykKLJCY/Diagrama-ER.png" target="_blank"><img src="https://i.ibb.co/ykKLJCY/Diagrama-ER.png" alt="Diagrama ER">
+<a href="https://i.ibb.co/R2SRV6r/ER.png" target="_blank"><img src="https://i.ibb.co/R2SRV6r/ER.png" alt="Diagrama ER">
 
 **Figura 2 - Diagrama ER**
 
