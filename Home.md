@@ -130,10 +130,10 @@ Neste módulo será realizado o processamento dos pedidos emitidos e a atualiza�
 - [X] **[RF 007] Módulo de Vendas**  
 Neste módulo será realizado o processamento dos dados recebidos dos pedidos realizados e será responsável por alimentar os relatórios e gráficos.
 
-- [ ] **[RF 008] Módulo de Permissões**  
+- [X] **[RF 008] Módulo de Permissões**  
 Neste módulo será responsável por controlar o acesso dos usuários as funcionalidades do sistema.
 
-- [ ] **[RF 009] Gerenciador de Relatórios**  
+- [X] **[RF 009] Gerenciador de Relatórios**  
 Este gerenciador será responsável por gerar relatórios que auxiliem na administração da empresa e controle de vendas, tais como, relatório de pedidos e vendas com filtros de status e/ou período e relatório de produtos,
 
 ### 6.2 Requisitos Não Funcionais
@@ -144,9 +144,7 @@ A seguir são apresentados os requisitos não funcionais:
 Por ser um sistema totalmente _web_ o usuário dependerá da conexão de internet para utilizar o mesmo
 - [x] **[RNF 002] O sistema deve rodar nas versões mais recentes dos principais navegadores**  
 Para poder atingir um público maior o sistema deve rodar nos principais navegadores em suas versões mais recentes  
-- [x] **[RNF 003] O sistema deve ser responsivo**   
-- [ ] **[RNF 004] O sistema deve salvar os _logs_ de toda a área administrativa com data/hora e alteração feita**  
-Para oferecer um nível de segurança mais elevado o sistema deve armazenar os _logs_ de todas as transações realizadas no sistema para facilitar a realização de possíveis auditorias.   
+- [x] **[RNF 003] O sistema deve ser responsivo**    
 
 ***
 
@@ -644,19 +642,6 @@ Na Figura 5 tem-se a tela contendo o formulário para o cadastro de usuários
             <td align="center" name="setembro">&nbsp;</td>
             <td align="center" name="outubro">&nbsp;</td>
             <td align="center" name="novembro">✔️</td>
-            <td align="center" name="dezembro">&nbsp;</td>
-        </tr> 
-<tr>
-            <td align="center">Desenvolver o sistema de logs</td>
-            <td align="center" name="marco">&nbsp;</td>
-            <td align="center" name="abril">&nbsp;</td>
-            <td align="center" name="maio">&nbsp;</td>
-            <td align="center" name="junho">&nbsp;</td>
-            <td align="center" name="julho">&nbsp;</td>
-            <td align="center" name="agosto">&nbsp;</td>
-            <td align="center" name="setembro">&nbsp;</td>
-            <td align="center" name="outubro">&nbsp;</td>
-            <td align="center" name="novembro">**</td>
             <td align="center" name="dezembro">&nbsp;</td>
         </tr>
     </tbody>
